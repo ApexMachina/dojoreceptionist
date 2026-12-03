@@ -149,7 +149,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25)}
  </div>
  <div class="verdict" id="verdict">By your numbers, missed calls cost about 14.1× the $129 monthly price. The free week will tell you if your numbers hold up.</div>
 </div>
-<div class="math" id="math"><b>The math, out in the open:</b> 10 missed calls/week × 4.33 weeks/month × 40% new customers × 30% who'd book × $350 per job = <b>$1,819/month</b>. × 12 = <b>$21,823/year</b>. $129/mo. No setup fee, no minimum. First week free.</div>
+<div class="math" id="math"><b>The math, out in the open:</b> 10 missed calls/week × 4.33 weeks/month × 40% new customers × 30% who'd book × $350 per job = <b>$1,819/month</b>. × 12 = <b>$21,823/year</b>. $199 setup + $129/mo. No minimum. First week free.</div>
 
 <h2 id="pick-heading"><span class="step">2</span>Hear it for your trade <small>Then hear it as your customers will.</small></h2>
 <select id="trade-pick" class="trade-select" aria-labelledby="pick-heading"></select>
@@ -157,10 +157,10 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25)}
 <p style="font-size:13px;color:var(--mute);margin-top:8px">The shops are made up. The voice and the questions are real. Ask about hours or services, ask what something costs and hear how it handles that, or leave a message, just as a customer would.</p>
 
 <h2><span class="step">3</span>What it costs</h2>
-<p style="font-size:15px;color:var(--mute);margin-top:8px">$129/mo. No setup fee, no minimum. First week free.</p>
+<p style="font-size:15px;color:var(--mute);margin-top:8px">$199 setup + $129/mo. No minimum. First week free.</p>
 <div class="price">
  <div><b>Free</b><span>first week</span></div>
- <div><b>$0</b><span>setup fee</span></div>
+ <div><b>$199</b><span>one-time setup</span></div>
  <div><b>$129</b><span>/mo, no minimum</span></div>
 </div>
 <ul class="list">
@@ -320,11 +320,11 @@ function calc(){
   var perDay=num("calls-day"), miss=Math.min(num("miss"),100)/100;
   pct=Math.min(num("buy"),100)/100; j=num("ticket");
   c=perDay*miss*7; jobs=c*W*pct; mo=jobs*j; yr=mo*12;
-  math="<b>The math, out in the open:</b> "+tidy(perDay)+" calls/day × "+Math.round(miss*100)+"% missed × 7 days = "+tidy(c)+" missed calls/week × "+W+" weeks/month × "+Math.round(pct*100)+"% who'd "+p.verb+" × "+money(j)+" average ticket = <b>"+money(mo)+"/month</b>. × 12 = <b>"+money(yr)+"/year</b>. $129/mo. No setup fee, no minimum. First week free.";
+  math="<b>The math, out in the open:</b> "+tidy(perDay)+" calls/day × "+Math.round(miss*100)+"% missed × 7 days = "+tidy(c)+" missed calls/week × "+W+" weeks/month × "+Math.round(pct*100)+"% who'd "+p.verb+" × "+money(j)+" average ticket = <b>"+money(mo)+"/month</b>. × 12 = <b>"+money(yr)+"/year</b>. $199 setup + $129/mo. No minimum. First week free.";
  }else{
   c=num("calls"); var neu=Math.min(num("newp"),100)/100; pct=Math.min(num("pct"),100)/100; j=num("job");
   jobs=c*W*neu*pct; mo=jobs*j; yr=mo*12;
-  math="<b>The math, out in the open:</b> "+c+" missed calls/week × "+W+" weeks/month × "+Math.round(neu*100)+"% new customers × "+Math.round(pct*100)+"% who'd book × "+money(j)+" per job = <b>"+money(mo)+"/month</b>. × 12 = <b>"+money(yr)+"/year</b>. $129/mo. No setup fee, no minimum. First week free.";
+  math="<b>The math, out in the open:</b> "+c+" missed calls/week × "+W+" weeks/month × "+Math.round(neu*100)+"% new customers × "+Math.round(pct*100)+"% who'd book × "+money(j)+" per job = <b>"+money(mo)+"/month</b>. × 12 = <b>"+money(yr)+"/year</b>. $199 setup + $129/mo. No minimum. First week free.";
  }
  $("yr").textContent=money(yr);
  $("jobs").textContent=jobsLabel(jobs);
