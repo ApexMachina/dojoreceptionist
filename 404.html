@@ -5,52 +5,39 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Page not found · Bella</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0a0d18">
+<meta name="theme-color" content="#0c1530">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="preload" href="/assets/dj/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("fx")</script>
+<link rel="stylesheet" href="/assets/dj/dojo-standard.css?v=20261226">
+<script src="/assets/dj/dojo-sfx.js?v=20261226" defer></script>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px;background:#0a0d18;color:#f3f5fb;font:400 1.0625rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:520px;width:100%}
-.brand{display:inline-flex;align-items:center;gap:10px;color:#f3f5fb;text-decoration:none;font:800 .9375rem/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.brand span{color:#e8b53b}
-.code{margin-top:32px;font:700 4rem/1 Georgia,"DejaVu Serif",serif;color:#e8b53b}
-h1{margin-top:8px;font:700 2rem/1.15 Georgia,"DejaVu Serif",serif}
-p{margin-top:12px;color:#d5dbea}
-.cta{display:grid;gap:12px;margin-top:28px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:12px 20px;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid #e8b53b}
-.g{background:#e8b53b;color:#120d00}
-.o{color:#f6d27a}
-a:focus-visible{outline:3px solid #f6d27a;outline-offset:3px}
+:root{--dj-bg:#f8f6f1;--dj-ink:#0f1a33;--dj-mute:#59627a;--dj-brand:#1f3a7a;--dj-brand-d:#152a5c;--dj-brand-hi:#3157a8;--dj-brand-l:#e7ecf7;--dj-brand-ll:#f2f5fb;--dj-gold:#cfa244;--dj-gold-hi:#f0d38a}
+.dj-header{background:rgba(12,21,48,.82);border-bottom-color:rgba(207,162,68,.35)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:650;min-height:44px}
+.brand .mk{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font:italic 400 22px/1 var(--dj-serif);color:var(--dj-gold-hi);background:linear-gradient(160deg,#1c2b58,#0c1530);border:1px solid rgba(207,162,68,.55)}
+.dj-header .fx-snd{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:#aab3cc}
+.dj-header .fx-snd[aria-pressed="true"]{color:var(--dj-gold-hi);border-color:rgba(207,162,68,.6)}
+body:before{background:radial-gradient(60% 40% at 92% -6%,rgba(207,162,68,.10),transparent 70%),radial-gradient(55% 40% at -5% 28%,rgba(31,58,122,.07),transparent 70%)}
+main{min-height:calc(100vh - 69px);display:grid;place-items:center;padding:40px 18px}
+.card{max-width:520px;text-align:center}
+.card p{color:var(--dj-mute)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
 </style>
 </head>
 <body>
+<header class="dj-header"><div class="dj-wrap">
+ <a class="brand" href="/"><span class="mk" aria-hidden="true">B</span>Bella</a><span class="tsp"></span>
+ <button type="button" class="fx-snd" id="fx-snd" aria-pressed="true" aria-label="Sound effects on. Turn off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+</div></header>
 <main>
- <a class="brand" href="/" aria-label="Bella, home"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#0a0d18" stroke="#e8b53b" stroke-width="4"/><text x="32" y="43" font-family="Georgia,serif" font-size="30" font-weight="700" text-anchor="middle" fill="#e8b53b">B</text></svg>Bella <span>· Your AI Guy</span></a>
- <p class="code">404</p>
- <h1>This page missed the call.</h1>
- <p>The link may be old or mistyped. Bella wouldn't leave you hanging, so here's where to go.</p>
- <div class="cta">
-  <a class="btn g" href="/">Go to the home page</a>
-  <a class="btn o" href="/#trades">Hear a trade demo</a>
-  <a class="btn o" href="tel:+15418330643">Call Bella · 541-833-0643</a>
+ <div class="card dj-rise">
+  <span class="bignum">404</span>
+  <h1 style="font-size:2.2rem">This page <em>went to voicemail.</em></h1>
+  <p>The page you're looking for isn't here. Bella's still answering, though.</p>
+  <div class="row"><a class="btn" href="/">Go to Bella's home</a><a class="btn ghost" href="tel:+15418330643">Call Bella: (541) 833-0643</a></div>
  </div>
 </main>
-<style>.dr-foot{max-width:1100px;margin:40px auto 0;padding:20px 20px calc(24px + env(safe-area-inset-bottom));border-top:1px solid rgba(128,128,128,.3);font:13px/1.9 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;opacity:.85}.dr-foot p+p{margin-top:4px}.dr-foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}.dr-foot a[aria-current]{font-weight:700}</style>
-<footer class="dr-foot"><p><b><a href="/" style="text-decoration:none">Bella</a></b> · built by <a href="https://jeremytheaiguy.com" style="text-decoration:none">Jeremy, your AI guy</a> · <a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a></p><nav aria-label="Site"><p><a href="/calculator/">Missed Call Math</a> · <a href="/missed-call-log/">7-Day Missed Call Log</a> · <a href="/reach-check/">Reach Check</a> · <a href="/call-your-own-shop/">Call Your Own Shop</a> · <a href="/partners/">Partners</a> · <a href="/compare/">Compare</a> · <a href="/blog/">Blog</a> · <a href="/huddle/">Monday Huddle</a> · <a href="/punch/">Dojo Punch</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p></nav><div class="as-featured">
-<p class="as-featured-label">As featured on</p>
-<p class="as-featured-row">
-<a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" height="51" alt="Launched on Fazier" loading="lazy" /></a>
-<a href="https://smollaunch.com" target="_blank" rel="noopener"><img src="https://smollaunch.com/badges/featured.svg" alt="Featured on Smol Launch" loading="lazy" width="250" height="60" /></a>
-</p>
-</div>
-<style>
-.as-featured{flex:none;width:100%;margin-top:16px;text-align:center}
-.as-featured .as-featured-label{display:block;margin:0 0 8px;color:#e8b53b;font-size:12px;line-height:1.4;letter-spacing:.04em;font-weight:700}
-.as-featured .as-featured-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px;margin:0}
-.as-featured a{display:inline-flex;align-items:center;min-height:0;line-height:0;text-decoration:none}
-.as-featured img[alt="Featured on Smol Launch"]{height:40px;width:auto}
-</style>
-</footer>
-
+<script>addEventListener("DOMContentLoaded",function(){if(window.DojoSFX)DojoSFX.init({key:"bella-sfx"})})</script>
 </body>
 </html>

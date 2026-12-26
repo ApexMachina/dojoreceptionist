@@ -1,0 +1,34 @@
+# Bella · AI receptionist by Dojo Studios
+
+> Bella is an AI phone receptionist for small and mid-size businesses. She answers every call routed to her, 24/7, tells every caller she's an AI and that the call is recorded, takes the caller's name, number and reason, and emails the business each caller's details right after the call. Built and set up personally by Jeremy Alvarado (founder, Dojo Studios; U.S. Marine Corps veteran), based in Veneta, Lane County, Oregon, serving Lane County (Eugene, Springfield, Veneta, Cottage Grove, Junction City, Florence) and businesses anywhere in the U.S.
+
+## Live today
+- Answers calls 24/7 (calls the business can't pick up are forwarded to Bella; the business keeps its number)
+- Says she's an AI and that the call is recorded, on every call
+- Takes the caller's name, number and reason, and reads the number back
+- Emails the business each caller's details right after the call
+
+## Not live yet
+- Text summaries, booking into a calendar, live transfer
+
+## Pricing (USD)
+- Bella: $129 a month + $199 one-time setup
+- Website + Bella: $799 one-time website build + $179 a month; Bella's setup is free
+- Bella Front Desk (multi-location groups): custom quote, starts with a free Missed-Call Audit: https://jeremytheaiguy.com/front-desk
+
+## Try it
+- Call Bella's demo line: +1 (541) 833-0643 (answered by Bella, an AI; calls are recorded)
+- 30-second demo video: https://jeremytheaiguy.com/front-desk/watch
+
+## Contact
+- Email: jeremy@dojoreceptionist.com
+- Site: https://dojoreceptionist.com/
+- Founder: https://jeremytheaiguy.com/
+
+## Pages
+- Home: https://dojoreceptionist.com/
+- Missed Call Math calculator: https://dojoreceptionist.com/calculator/
+- Blog: https://dojoreceptionist.com/blog/
+- Compare: https://dojoreceptionist.com/compare/
+- Privacy: https://dojoreceptionist.com/privacy/
+- Terms: https://dojoreceptionist.com/terms/

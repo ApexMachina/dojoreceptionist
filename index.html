@@ -1,17 +1,17 @@
 <!doctype html>
 <!--
-  Bella · dojoreceptionist.com · v3.1 UNIVERSAL (2026-11-10)
-  Location-neutral copy on top of v3 @ ca76fd1. Single file: inline CSS + inline SVG icon sprite,
-  one small script (trade picker; on-site ElevenLabs demo widget loads only after a tap on "Hear it").
-  Free-week form posts to FormSubmit (email delivery). No outside fonts, images or tracking.
+  Bella · dojoreceptionist.com · v4 (2026-12-26) Bella product home in the Dojo product standard.
+  Kit: /assets/dj/ (dojo-standard.css + dojo-sfx.js + self-hosted Inter / Instrument Serif). Bella colors: navy + champagne gold.
+  Facts rule: only live features are stated as live. Prices match jeremytheaiguy.com (2026-12-23 ladder).
+  Get-started form posts to FormSubmit (email delivery to jeremy@dojoreceptionist.com). Rollback: git tag pre-modernize-20261226.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bella · AI receptionist for any business, big or small</title>
-<meta name="description" content="Bella is an AI receptionist tailored to your business. She answers every call, says she's an AI, and sends who called and what they need. Jeremy sets her up.">
-<meta name="theme-color" content="#0a0d18">
+<title>Bella · AI receptionist that answers every call, 24/7 | Lane County, Oregon</title>
+<meta name="description" content="Bella is an AI receptionist that answers your calls 24/7, says she's an AI, and emails you each caller's details. Set up by Jeremy Alvarado in Lane County, Oregon. $129/mo.">
+<meta name="theme-color" content="#0c1530">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
@@ -19,1164 +19,542 @@
 <link rel="canonical" href="https://dojoreceptionist.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bella">
-<meta property="og:title" content="Bella · A missed call is someone else's customer">
-<meta property="og:description" content="A missed call is someone else's customer. Bella answers, says she's an AI, and emails you who called and what they need. Set up by Jeremy, a Marine vet.">
+<meta property="og:title" content="Bella · Every call answered, day or night">
+<meta property="og:description" content="An AI receptionist that answers 24/7, says she's an AI, and emails you who called and what they need. Call her and hear for yourself: (541) 833-0643.">
 <meta property="og:image" content="https://dojoreceptionist.com/assets/og-share.png">
 <meta property="og:url" content="https://dojoreceptionist.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://dojoreceptionist.com/assets/og-share.png">
-<meta name="twitter:title" content="Bella · A missed call is someone else's customer">
-<meta name="twitter:description" content="Bella takes the calls you miss, says she's an AI, and emails you who called and what they need. $199 setup + $129/mo, first week free, no contract.">
+<meta name="twitter:title" content="Bella · Every call answered, day or night">
+<meta name="twitter:description" content="Bella answers your calls 24/7, says she's an AI, and emails you each caller's details. $129/mo + $199 setup.">
+<meta name="geo.region" content="US-OR">
+<meta name="geo.placename" content="Veneta, Lane County, Oregon">
+<link rel="preload" href="/assets/dj/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/dj/fonts/is-regular.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("fx")</script>
+<link rel="stylesheet" href="/assets/dj/dojo-standard.css?v=20261226">
+<script src="/assets/dj/dojo-sfx.js?v=20261226" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Organization",
+   "@type": ["Organization","LocalBusiness"],
    "@id": "https://dojoreceptionist.com/#org",
-   "name": "Bella",
+   "name": "Bella by Dojo Studios",
+   "alternateName": ["Bella AI receptionist","Dojo Receptionist"],
    "url": "https://dojoreceptionist.com/",
    "logo": "https://dojoreceptionist.com/assets/favicon-512.png",
+   "image": "https://dojoreceptionist.com/assets/og-share.png",
    "email": "jeremy@dojoreceptionist.com",
    "telephone": "+1-541-833-0643",
-   "founder": {
-    "@type": "Person",
-    "name": "Jeremy Alvarado"
-   }
+   "address": {"@type": "PostalAddress","addressLocality": "Veneta","addressRegion": "OR","addressCountry": "US"},
+   "areaServed": [
+    {"@type": "AdministrativeArea","name": "Lane County, Oregon"},
+    {"@type": "City","name": "Eugene, Oregon"},
+    {"@type": "City","name": "Springfield, Oregon"},
+    {"@type": "City","name": "Veneta, Oregon"},
+    {"@type": "City","name": "Cottage Grove, Oregon"},
+    {"@type": "City","name": "Junction City, Oregon"},
+    {"@type": "City","name": "Florence, Oregon"},
+    {"@type": "Country","name": "United States"}
+   ],
+   "founder": {"@type": "Person","name": "Jeremy Alvarado","jobTitle": "Founder, Dojo Studios","url": "https://jeremytheaiguy.com/"},
+   "sameAs": ["https://jeremytheaiguy.com/"]
   },
   {
    "@type": "Service",
    "@id": "https://dojoreceptionist.com/#service",
-   "name": "Bella",
-   "serviceType": "AI phone receptionist for missed calls",
-   "provider": {
-    "@id": "https://dojoreceptionist.com/#org"
-   },
-   "description": "Bella answers the calls an owner-run shop misses, says she's an AI, and emails the owner who called and what they need. She never quotes prices and never diagnoses. She texts or emails a secure payment link, and she never asks for or hears card numbers.",
+   "name": "Bella AI receptionist",
+   "serviceType": "AI phone receptionist",
+   "provider": {"@id": "https://dojoreceptionist.com/#org"},
+   "areaServed": {"@type": "AdministrativeArea","name": "Lane County, Oregon"},
+   "description": "Bella answers the calls routed to her 24/7, tells every caller she's an AI and that the call is recorded, takes the caller's name, number and reason, and emails the business each caller's details.",
    "offers": [
     {
      "@type": "Offer",
-     "name": "Bella monthly plan",
-     "url": "https://dojoreceptionist.com/#price",
+     "name": "Bella",
+     "url": "https://dojoreceptionist.com/#pricing",
      "price": "129.00",
      "priceCurrency": "USD",
-     "priceSpecification": {
-      "@type": "UnitPriceSpecification",
-      "price": "129.00",
-      "priceCurrency": "USD",
-      "unitText": "month",
-      "referenceQuantity": {
-       "@type": "QuantitativeValue",
-       "value": 1,
-       "unitCode": "MON"
-      }
-     },
-     "description": "$129 a month plus a one-time $199 setup. First week free. 150 calls a month. No overage charges. Cancel the same day.",
+     "priceSpecification": {"@type": "UnitPriceSpecification","price": "129.00","priceCurrency": "USD","unitText": "month"},
+     "description": "$129 a month plus a one-time $199 setup.",
      "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://dojoreceptionist.com/#org"
-     }
+     "seller": {"@id": "https://dojoreceptionist.com/#org"}
     },
     {
      "@type": "Offer",
-     "name": "After-hours Bella",
-     "url": "https://dojoreceptionist.com/#after-hours",
-     "price": "49.00",
+     "name": "Website + Bella",
+     "url": "https://dojoreceptionist.com/#pricing",
+     "price": "799.00",
      "priceCurrency": "USD",
-     "priceSpecification": {
-      "@type": "UnitPriceSpecification",
-      "price": "49.00",
-      "priceCurrency": "USD",
-      "unitText": "month",
-      "referenceQuantity": {
-       "@type": "QuantitativeValue",
-       "value": 1,
-       "unitCode": "MON"
-      }
-     },
-     "description": "$49 a month. Bella answers only when you're closed: nights, weekends, and any other hours you don't pick up. First week free. 60 calls a month. No overage charges. Cancel the same day. She never quotes a price and never diagnoses. She texts or emails a secure payment link, and she never asks for or hears card numbers.",
+     "description": "$799 one-time website build plus $179 a month. Bella's setup is free.",
      "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://dojoreceptionist.com/#org"
-     }
-    },
-    {
-     "@type": "AggregateOffer",
-     "name": "Reminder and win-back calls",
-     "url": "https://dojoreceptionist.com/#reminders",
-     "lowPrice": "99.00",
-     "highPrice": "199.00",
-     "priceCurrency": "USD",
-     "offerCount": 2,
-     "description": "Per campaign. $99 for up to 100 contacts, $199 for up to 300. Bella only calls people who already did business with you and honors do-not-call requests and opt-outs. Available on its own or with a Bella plan.",
-     "availability": "https://schema.org/InStock",
-     "seller": {
-      "@id": "https://dojoreceptionist.com/#org"
-     }
+     "seller": {"@id": "https://dojoreceptionist.com/#org"}
     }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://dojoreceptionist.com/#faq",
+   "mainEntity": [
+    {"@type": "Question","name": "Does Bella tell callers she's an AI?","acceptedAnswer": {"@type": "Answer","text": "Yes. At the start of every call Bella says she's an AI and that the call is recorded. She never pretends to be a person."}},
+    {"@type": "Question","name": "What does Bella do today?","acceptedAnswer": {"@type": "Answer","text": "She answers every call routed to her, 24/7, takes the caller's name, number and reason, and emails you each caller's details right after the call."}},
+    {"@type": "Question","name": "Can Bella text, book into my calendar or transfer calls?","acceptedAnswer": {"@type": "Answer","text": "Not today. Text summaries, calendar booking and live transfer are coming. Today every caller's details arrive by email."}},
+    {"@type": "Question","name": "How much does Bella cost?","acceptedAnswer": {"@type": "Answer","text": "Bella is $129 a month plus a one-time $199 setup. With a website it's $799 one-time plus $179 a month, and Bella's setup is free. Multi-location groups get a custom quote through Bella Front Desk."}},
+    {"@type": "Question","name": "Do I keep my phone number?","acceptedAnswer": {"@type": "Answer","text": "Yes. Your calls forward to Bella when you can't pick up, and Jeremy sets up the forwarding with you."}}
    ]
   }
  ]
 }
 </script>
 <style>
-/* ---------- tokens ---------- */
 :root{
- --bg:#0a0d18;--n1:#0f1730;--n2:#16213f;--n3:#1d2a4f;--line:#2a3966;
- --gold:#e8b53b;--gold2:#f6d27a;--on-gold:#120d00;
- --ink:#f3f5fb;--ink2:#d5dbea;--mute:#aeb8d0;
- --paper:#ffffff;--paper-ink:#1b2233;--paper-mute:#5a6378;--paper-line:#e3e7ef;
- /* type scale 1.25, base 17px */
- --t-xs:.8125rem;--t-s:.9375rem;--t-m:1.0625rem;--t-l:1.3125rem;--t-xl:1.625rem;--t-2xl:2.0625rem;--t-3xl:2.5625rem;
- --sp1:4px;--sp2:8px;--sp3:12px;--sp4:16px;--sp5:24px;--sp6:32px;--sp7:48px;--sp8:64px;
- --r:10px;--bar-h:76px;
- --serif:Georgia,"DejaVu Serif","Times New Roman",serif;
- --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ --dj-bg:#f8f6f1;--dj-ink:#0f1a33;--dj-ink2:#2b3754;--dj-mute:#59627a;--dj-line:#e4e0d6;--dj-line2:#d4cfc2;
+ --dj-brand:#1f3a7a;--dj-brand-d:#152a5c;--dj-brand-hi:#3157a8;--dj-brand-l:#e7ecf7;--dj-brand-ll:#f2f5fb;
+ --dj-gold:#cfa244;--dj-gold-hi:#f0d38a;--dj-gold-d:#7d5a12;--dj-gold-l:#faf0da;
+ --navy:#0c1530;--navy2:#111d3f;--navy3:#18264f;--champ:#ecd9a6;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:16px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font:400 var(--t-m)/1.55 var(--sans);background:var(--bg);color:var(--ink);overflow-x:hidden;
- padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom))}
-a{color:var(--gold2);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.narrow{max-width:720px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;background:var(--gold);color:var(--on-gold);padding:10px 14px;border-radius:8px;font-weight:800;z-index:50}
-.skip:focus{top:12px}
-svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-
-/* ---------- type ---------- */
-h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;color:var(--ink)}
-h1{font-size:var(--t-2xl);line-height:1.08}
-h2{font-size:var(--t-xl);line-height:1.15}
-h3{font-size:var(--t-l);line-height:1.25}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font:800 var(--t-xs)/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
-.eyebrow::before{content:"";width:18px;height:2px;background:var(--gold)}
-.lead{font-size:var(--t-m);color:var(--ink2);margin-top:var(--sp3);max-width:60ch}
-.fine{font-size:var(--t-s);color:var(--mute);margin-top:var(--sp3);line-height:1.5}
-
-/* ---------- top bar ---------- */
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--ink);font:800 var(--t-s)/1 var(--sans);letter-spacing:.08em;text-transform:uppercase}
-.brand span{color:var(--gold)}
-.btn.top-call{display:none}
-
-/* ---------- buttons ---------- */
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 20px;border-radius:var(--r);
- font:800 var(--t-m)/1.2 var(--sans);text-decoration:none;text-align:center;border:2px solid transparent;transition:transform .12s,background .12s}
-.btn:active{transform:translateY(1px)}
-.btn.g{background:var(--gold);color:var(--on-gold)}
-.btn.g:hover{background:var(--gold2)}
-.btn.o{background:transparent;color:var(--gold2);border-color:var(--gold)}
-.btn.o:hover{background:rgba(232,181,59,.1)}
-.btn small{display:block;font-weight:600;font-size:var(--t-xs);opacity:.85}
-
-/* ---------- hero ---------- */
-.hero{background:radial-gradient(120% 80% at 85% 0%,#1a2650 0%,rgba(10,13,24,0) 60%),linear-gradient(180deg,#121a35,var(--bg));border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;gap:var(--sp6);padding:var(--sp4) 0 var(--sp7)}
-.hero h1{margin-top:var(--sp4)}
-.hero h1 em{display:block;font-style:normal;color:var(--gold)}
-.hero .sub{font-size:var(--t-m);color:var(--ink2);margin-top:var(--sp4);max-width:34em}
-.cta{display:grid;gap:var(--sp3);margin-top:var(--sp5)}
-.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:var(--sp4);padding:8px 14px;border:1px solid var(--gold);border-radius:999px;
- font:700 var(--t-s)/1.3 var(--sans);color:var(--gold2);text-decoration:none;background:rgba(232,181,59,.08)}
-.chip svg.i{width:18px;height:18px}
-.honest{display:flex;gap:12px;margin-top:var(--sp5);padding:var(--sp4);border-left:3px solid var(--gold);background:rgba(255,255,255,.03);border-radius:0 var(--r) var(--r) 0;font-size:var(--t-s);color:var(--ink2)}
-.honest svg.i{color:var(--gold);margin-top:2px}
-.honest b{color:var(--ink)}
-
-/* ---------- sections ---------- */
-section{padding:var(--sp7) 0 0}
-.sec-head{max-width:720px}
-.sec-head h2{margin-top:var(--sp2)}
-.grid{display:grid;gap:var(--sp3);margin-top:var(--sp5)}
-.card{background:var(--n1);border:1px solid var(--line);border-radius:var(--r);padding:var(--sp4) var(--sp4) var(--sp5)}
-.card h3{display:flex;align-items:center;gap:10px;font-size:var(--t-l)}
-.card p{margin-top:var(--sp2);font-size:var(--t-s);color:var(--ink2)}
-.ic{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;background:var(--n3);color:var(--gold);flex:none}
-.bad .ic{color:var(--mute)}
-.bad h3{font-family:var(--sans);font-size:var(--t-m);font-weight:800}
-.fourth{display:flex;gap:12px;align-items:flex-start;margin-top:var(--sp3);padding:var(--sp4);border:1px solid var(--gold);border-radius:var(--r);background:linear-gradient(135deg,rgba(232,181,59,.12),rgba(232,181,59,.03))}
-.fourth .ic{background:var(--gold);color:var(--on-gold)}
-.fourth p{font-size:var(--t-s);color:var(--ink2)}
-.fourth b{display:block;color:var(--ink);font-size:var(--t-m)}
-
-/* call timeline */
-.call{list-style:none;margin-top:var(--sp5);position:relative}
-.call::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:2px;background:var(--line)}
-.call li{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;padding-bottom:var(--sp5)}
-.call li:last-child{padding-bottom:0}
-.call .ic{position:relative;z-index:1;border:1px solid var(--line)}
-.call b{display:block;font-size:var(--t-m);color:var(--ink)}
-.call p{font-size:var(--t-s);color:var(--ink2);margin-top:2px}
-.say{display:block;margin-top:var(--sp2);padding:10px 12px;border-radius:10px 10px 10px 2px;background:var(--n2);border:1px solid var(--line);font-size:var(--t-s);color:var(--ink);font-style:italic}
-.say.caller{border-radius:10px 10px 2px 10px;background:#0c1222}
-.say i{font-style:normal;font-weight:800;color:var(--gold2);font-size:var(--t-xs);letter-spacing:.06em;text-transform:uppercase;margin-right:6px}
-
-/* email card */
-.mail{margin-top:var(--sp5);background:var(--paper);color:var(--paper-ink);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);max-width:560px}
-.mail-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#f3f5f9;border-bottom:1px solid var(--paper-line);font:600 var(--t-xs)/1 var(--sans);color:var(--paper-mute)}
-.mail-bar svg.i{width:18px;height:18px;color:var(--paper-mute)}
-.mail-head{padding:14px 16px 12px;border-bottom:1px solid var(--paper-line)}
-.mail-subj{font:800 var(--t-m)/1.3 var(--sans);color:var(--paper-ink)}
-.tag{display:inline-block;margin-right:6px;padding:2px 7px;border-radius:4px;background:var(--gold);color:var(--on-gold);font:800 11px/1.5 var(--sans);letter-spacing:.06em;vertical-align:2px}
-.mail-from{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:var(--t-xs);color:var(--paper-mute)}
-.av{width:32px;height:32px;border-radius:50%;background:#0a0d18;color:var(--gold);display:flex;align-items:center;justify-content:center;font:700 13px var(--serif);flex:none}
-.mail-from b{color:var(--paper-ink);font-size:var(--t-s)}
-.mail-body{padding:14px 16px 16px}
-.mail dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:var(--t-s)}
-.mail dt{color:var(--paper-mute);font-weight:600}
-.mail dd{color:var(--paper-ink);font-weight:600}
-.mail .sum{margin-top:12px;padding-top:12px;border-top:1px solid var(--paper-line);font-size:var(--t-s);line-height:1.5;color:#2c3446}
-.mail .tx{margin-top:12px;font-size:var(--t-xs);color:var(--paper-mute)}
-.cap{margin-top:var(--sp3);font-size:var(--t-xs);color:var(--mute)}
-
-/* hero call card (desktop) */
-.callcard{width:100%;max-width:440px;background:var(--n1);border:1px solid var(--line);border-radius:18px;padding:var(--sp5);box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.callcard .who-call{display:flex;align-items:center;gap:12px}
-.callcard .who-call b{display:block;font:700 var(--t-l)/1.2 var(--serif)}
-.callcard .who-call span{font-size:var(--t-xs);color:var(--mute)}
-.callcard .live{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font:800 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold2)}
-.callcard .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
-.callcard .say{font-size:var(--t-m);line-height:1.5;margin-top:var(--sp4)}
-.callcard .cap{margin-top:var(--sp4)}
-.swipe{display:none;margin-top:var(--sp2);font-size:var(--t-xs);color:var(--mute)}
-/* trades */
-.trade{background:var(--n1);border:1px solid var(--line);border-radius:var(--r);padding:var(--sp4)}
-.trade h3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:var(--t-l)}
-.trade h3 .ticon{width:40px;height:40px;flex:none;display:block;padding:6px;border-radius:10px;background:var(--n3)}
-.trade h3 small{font:800 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--on-gold);background:var(--gold);padding:5px 7px;border-radius:4px}
-.sit{margin-top:var(--sp3);font-size:var(--t-s);font-style:italic;color:var(--ink)}
-.does{margin-top:var(--sp2);font-size:var(--t-s);color:var(--ink2)}
-.does b{color:var(--gold2)}
-.trade .btn{margin-top:var(--sp4);min-height:52px;font-size:var(--t-s)}
-.soon{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:var(--sp4);border:1px dashed var(--line);border-radius:var(--r);color:var(--mute);font-weight:700;font-size:var(--t-s)}
-.tradepick{margin-top:var(--sp6);padding:var(--sp4);border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.02)}
-.tradepick label{display:block;font-weight:800;font-size:var(--t-m)}
-.tradepick label span{display:block;margin-top:2px;font-weight:500;font-size:var(--t-s);color:var(--mute)}
-.trade-select{display:block;width:100%;min-height:56px;margin-top:var(--sp3);padding:0 46px 0 14px;font:700 var(--t-m)/1.3 var(--sans);color:var(--ink);background-color:var(--n2);
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'><path d='M3 6l5 5 5-5' fill='none' stroke='%23e8b53b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/></svg>");
- background-repeat:no-repeat;background-position:right 14px center;border:1px solid var(--gold);border-radius:var(--r);cursor:pointer;appearance:none;-webkit-appearance:none}
-.trade-select option{color:#120d00;background:#fff}
-.stage{margin-top:var(--sp3)}
-.stage .trade{display:none}
-.stage .trade.on{display:block}
-
-/* nevers */
-.never{display:grid;gap:var(--sp3);margin-top:var(--sp5)}
-.never li{list-style:none;display:flex;align-items:center;gap:14px;padding:var(--sp4);background:var(--n1);border:1px solid var(--line);border-radius:var(--r)}
-.never .ic{background:rgba(232,181,59,.12)}
-.never b{display:block;font:800 var(--t-m)/1.25 var(--sans)}
-.never div>span{display:block;font-size:var(--t-s);color:var(--ink2);margin-top:2px}
-.yours{margin-top:var(--sp3);font-size:var(--t-s);color:var(--ink2)}
-.yours b{color:var(--gold2)}
-
-/* steps */
-.steps{list-style:none;counter-reset:s;display:grid;gap:var(--sp3);margin-top:var(--sp5)}
-.steps li{counter-increment:s;position:relative;padding:var(--sp4) var(--sp4) var(--sp4) 64px;background:var(--n1);border:1px solid var(--line);border-radius:var(--r)}
-.steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--gold);color:var(--on-gold);font:700 var(--t-m)/1 var(--serif)}
-.steps b{display:block;font-size:var(--t-m)}
-.steps span{display:block;font-size:var(--t-s);color:var(--ink2);margin-top:2px}
-
-/* price */
-.price{position:relative;margin-top:var(--sp5);padding:var(--sp5) var(--sp4);border:2px solid var(--gold);border-radius:14px;background:linear-gradient(160deg,var(--n2),var(--n1))}
-.price .flag{position:absolute;top:-14px;left:16px;background:var(--gold);color:var(--on-gold);font:800 var(--t-xs)/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:8px 10px;border-radius:6px}
-.amt{font:700 3.5rem/1 var(--serif);color:var(--gold);letter-spacing:-.02em}
-.amt small{font:600 var(--t-m) var(--sans);color:var(--ink2);margin-left:4px;letter-spacing:0}
-.price .lede{margin-top:var(--sp2);font-weight:700;color:var(--ink)}
-.price ul{list-style:none;margin-top:var(--sp4)}
-.price li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:var(--t-s);color:var(--ink2)}
-.price li svg.i{width:20px;height:20px;color:var(--gold);margin-top:1px}
-.price li b{color:var(--ink)}
-.price .btn{margin-top:var(--sp4)}
-
-/* secondary offers under the $129 hero; quieter border, smaller type */
-.more-plans{margin-top:var(--sp6)}
-.more-plans-lead{margin:8px 0 0;max-width:36rem}
-.more-plans-grid{display:grid;gap:var(--sp4);margin-top:var(--sp5)}
-.price.alt{margin-top:0;border-width:1px;background:var(--n1)}
-.price.alt .amt{font-size:2.25rem}
-.price.alt .flag{background:var(--n3);color:var(--gold2);border:1px solid var(--gold)}
-.price.alt h3{margin:10px 0 0;font:700 var(--t-l)/1.2 var(--serif);color:var(--ink)}
-@media (min-width:640px){
- .more-plans-grid{grid-template-columns:1fr 1fr;align-items:stretch}
- .price.alt{display:flex;flex-direction:column}
- .price.alt .btn{margin-top:auto}
- .price.alt.wide{grid-column:1/-1}
+.dj-wrap{max-width:1120px}
+body:before{background:radial-gradient(60% 40% at 92% -6%,rgba(207,162,68,.10),transparent 70%),radial-gradient(55% 40% at -5% 28%,rgba(31,58,122,.07),transparent 70%)}
+.skip{position:absolute;left:-999px;top:8px;z-index:99;background:#fff;padding:10px 14px;border-radius:10px}
+.skip:focus{left:12px}
+/* header */
+.dj-header{background:rgba(12,21,48,.9)}
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){.dj-header{background:rgba(12,21,48,.78)}}
+.dj-header{border-bottom-color:rgba(207,162,68,.35)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-height:44px}
+.brand .mk{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font:italic 400 22px/1 var(--dj-serif);color:var(--dj-gold-hi);background:linear-gradient(160deg,#1c2b58,#0c1530);border:1px solid rgba(207,162,68,.55);box-shadow:0 0 18px -6px rgba(207,162,68,.6)}
+.brand{white-space:nowrap}.brand b{font-weight:650;font-size:16px;letter-spacing:-.01em}.brand small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#aab3cc;font-weight:550}
+.hnav{display:flex;gap:4px;margin-left:18px}
+.hnav a{white-space:nowrap;color:#d6dbea;text-decoration:none;font-size:14.5px;font-weight:550;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.hnav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.hcall{white-space:nowrap}
+.hcall .short{display:none}
+.dj-header .fx-snd{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:#aab3cc}
+.dj-header .fx-snd[aria-pressed="true"]{color:var(--dj-gold-hi);border-color:rgba(207,162,68,.6);box-shadow:0 0 14px rgba(207,162,68,.25)}
+@media (prefers-reduced-motion:no-preference){.fx .hcall{animation:neon 2.8s ease-in-out infinite}}
+@keyframes neon{0%,100%{box-shadow:0 0 0 0 rgba(240,211,138,.0),0 10px 28px -10px rgba(207,162,68,.6),inset 0 1px 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 22px 2px rgba(240,211,138,.45),0 10px 28px -10px rgba(207,162,68,.6),inset 0 1px 0 rgba(255,255,255,.55)}}
+@media(max-width:900px){.hnav{display:none}}
+@media(max-width:560px){.hcall .long{display:none}.hcall .short{display:inline}.brand small{display:none}}
+/* dark bands */
+.dark{background:radial-gradient(70% 60% at 80% 0%,rgba(49,87,168,.28),transparent 70%),linear-gradient(180deg,var(--navy),var(--navy2));color:#e9ecf5}
+.dark h1,.dark h2{color:#fff}
+.dark h1 em,.dark h2 em{background:linear-gradient(100deg,#f6e2a8,#e8c25a 45%,var(--dj-gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.dark .eyebrow{color:var(--dj-gold-hi)}
+.dark p{color:#c3cadc}
+.dark a:not(.btn){color:var(--champ)}
+.dark .btn.ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.28);color:#fff}
+.dark .btn.ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(240,211,138,.6);color:#fff}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 64px;isolation:isolate}
+.hero .art{position:absolute;inset:0;z-index:-1}
+.hero .art img{width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.hero .art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(12,21,48,.94) 38%,rgba(12,21,48,.35) 70%,rgba(12,21,48,.15) 100%),linear-gradient(0deg,var(--navy) 0%,transparent 30%)}
+.hero .copy{max-width:600px}
+.hero h1{font-size:clamp(2.7rem,6.4vw,4.6rem);line-height:1;margin:.25em 0 .35em}
+.hero .lede{font-size:1.14rem;line-height:1.6;max-width:540px;color:#d3d9e8}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;list-style:none;font-size:14px;color:#aeb7cd}
+.trust li{display:flex;align-items:center;gap:7px}.trust .ic{color:var(--dj-gold-hi)}
+.onair{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 10px;border-radius:999px;border:1px solid rgba(207,162,68,.45);background:rgba(12,21,48,.55);font-size:13px;font-weight:600;color:var(--champ)}
+.onair i{width:9px;height:9px;border-radius:50%;background:#5fd39a;box-shadow:0 0 0 0 rgba(95,211,154,.6)}
+@media (prefers-reduced-motion:no-preference){.fx .onair i{animation:ping 2s infinite}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(95,211,154,.55)}80%,100%{box-shadow:0 0 0 10px rgba(95,211,154,0)}}
+.wave{display:flex;align-items:center;gap:3px;height:22px;margin-left:2px}
+.wave b{display:block;width:3px;border-radius:2px;background:var(--dj-gold-hi);height:6px;opacity:.85}
+@media (prefers-reduced-motion:no-preference){.fx .wave b{animation:wv 1.1s ease-in-out infinite}.fx .wave b:nth-child(2){animation-delay:.15s}.fx .wave b:nth-child(3){animation-delay:.3s}.fx .wave b:nth-child(4){animation-delay:.45s}.fx .wave b:nth-child(5){animation-delay:.6s}}
+@keyframes wv{0%,100%{height:5px}50%{height:20px}}
+@media(max-width:760px){
+ .hero{padding:0 0 44px}
+ .hero .art{position:relative;height:300px;margin-bottom:-60px}
+ .hero .art img{object-position:82% 20%}
+ .hero .art:after{background:linear-gradient(0deg,var(--navy) 6%,rgba(12,21,48,.2) 60%,rgba(12,21,48,0))}
+ .hero .ctas .btn{flex:1 1 100%}
 }
-
-/* cost estimates */
-details{background:var(--n1);border:1px solid var(--line);border-radius:var(--r);margin-top:var(--sp3)}
-summary{cursor:pointer;list-style:none;min-height:56px;display:flex;align-items:center;padding:12px 48px 12px 16px;font-weight:800;font-size:var(--t-m);position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:18px;top:50%;width:10px;height:10px;margin-top:-7px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg);transition:transform .15s}
-details[open] summary::after{transform:rotate(-135deg);margin-top:-2px}
-details[open]{border-color:var(--gold)}
-details .in{padding:0 16px 16px;font-size:var(--t-s);color:var(--ink2)}
-details .in p+p{margin-top:8px}
-ul.cost{list-style:none}
-ul.cost li{padding:10px 0;border-top:1px solid var(--line)}
-ul.cost li:first-child{border-top:0}
-ul.cost b{color:var(--ink)}
-ul.cost a{font-weight:700}
-.math{margin-top:var(--sp4);padding:var(--sp4);border-radius:var(--r);background:var(--n1);border:1px solid var(--line);font-size:var(--t-s);color:var(--ink2)}
-.math .big{display:block;font:700 var(--t-2xl)/1 var(--serif);color:var(--gold);margin:6px 0 8px}
-.math .btn{margin-top:var(--sp4)}
-
-/* who */
-.who{display:grid;gap:var(--sp4);margin-top:var(--sp5)}
-.badge{display:flex;align-items:center;gap:14px}
-.badge .ic{width:56px;height:56px;border-radius:14px}
-.badge .ic svg.i{width:30px;height:30px}
-.badge b{display:block;font:700 var(--t-l)/1.2 var(--serif)}
-.badge span{display:block;font-size:var(--t-s);color:var(--mute)}
-.who p{font-size:var(--t-m);color:var(--ink2)}
-.facts{list-style:none;display:grid;gap:8px;margin-top:var(--sp2)}
-.facts li{display:flex;gap:10px;align-items:flex-start;font-size:var(--t-s);color:var(--ink2)}
-.facts svg.i{width:20px;height:20px;color:var(--gold);margin-top:1px}
-.also{margin-top:var(--sp4);font-size:var(--t-s);color:var(--mute)}
-.also b{color:var(--ink2)}
-
+/* sections */
+section{padding:76px 0}
+.sec-h{max-width:700px;margin-bottom:30px}
+.sec-h p{color:var(--dj-mute);font-size:1.05rem}
+.grid{display:grid;gap:16px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{margin:0}
+.card h3{margin:0 0 6px;font-size:1.08rem}.card p{margin:0;color:var(--dj-mute)}
+.dark .card{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border-color:rgba(255,255,255,.12);box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
+.dark .card p{color:#b9c1d6}.dark .card h3{color:#fff}
+.dark .icon{background:rgba(207,162,68,.12);border-color:rgba(207,162,68,.4);color:var(--dj-gold-hi)}
+/* demo video */
+.demo{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.demo{grid-template-columns:1.25fr .75fr}}
+.screen{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(207,162,68,.45);box-shadow:0 40px 80px -40px rgba(0,0,0,.8),0 0 0 6px rgba(255,255,255,.03);background:#060b1c;aspect-ratio:16/9}
+.screen video,.screen img{display:block;width:100%;height:100%;object-fit:cover}
+.screen .tag{position:absolute;left:14px;top:14px;padding:6px 12px;border-radius:999px;background:rgba(12,21,48,.8);border:1px solid rgba(207,162,68,.45);color:var(--champ);font-size:12.5px;font-weight:600;letter-spacing:.04em}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:flex;gap:14px;align-items:flex-start}
+.steps .n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:italic 400 18px/1 var(--dj-serif);color:#1b1404;background:linear-gradient(180deg,var(--dj-gold-hi),var(--dj-gold))}
+.steps b{display:block;color:#fff}.steps span{color:#b9c1d6;font-size:.96rem}
+/* email sample */
+.mail{border-radius:20px;background:#fffdf8;border:1px solid var(--dj-line);box-shadow:0 30px 60px -30px rgba(15,26,51,.45);overflow:hidden;color:var(--dj-ink)}
+.mail .bar{display:flex;align-items:center;gap:8px;padding:11px 16px;background:#f1ece0;border-bottom:1px solid var(--dj-line);font-size:12.5px;color:var(--dj-mute)}
+.mail .bar i{width:9px;height:9px;border-radius:50%;background:#d6cfbf}
+.mail .bar .new{margin-left:auto;padding:2px 9px;border-radius:999px;background:var(--dj-gold-g);color:#2b1d02;font-weight:700;font-size:11px;letter-spacing:.06em}
+.mail .hd{padding:16px 18px 12px;border-bottom:1px solid var(--dj-line)}
+.mail .from{display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--dj-mute)}
+.mail .from .mk{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:italic 18px/1 var(--dj-serif);color:var(--dj-gold-hi);background:var(--navy)}
+.mail .subj{margin:10px 0 0;font-weight:700;font-size:1.02rem}
+.mail dl{margin:0;padding:12px 18px 16px;display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:14.5px}
+.mail dt{color:var(--dj-mute)}.mail dd{margin:0;font-weight:550}
+.mail .hl{background:linear-gradient(180deg,transparent 58%,rgba(240,211,138,.7) 58%);padding:0 2px}
+.mail .ft{padding:0 18px 16px;font-size:12.5px;color:var(--dj-mute)}
+/* now vs next */
+.now li,.next li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--dj-line)}
+.now li:last-child,.next li:last-child{border-bottom:0}
+.now,.next{list-style:none;margin:10px 0 0;padding:0}
+.now .ic{color:var(--dj-brand);margin-top:4px}.next .ic{color:var(--dj-mute);margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.pill.live{background:#e5f4ec;color:#1d6a44;border:1px solid #bfe2cf}
+.pill.soon{background:var(--dj-brand-ll);color:var(--dj-brand-d);border:1px solid var(--dj-line2)}
+/* stats */
+#why .stats{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:900px){#why .stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.dark .sec-h p{color:#c3cadc}
+.stats .stat{padding:18px}
+.stat small{display:block;margin-top:8px;font-size:12px;color:var(--dj-mute);line-height:1.45}
+.stat small a{color:var(--dj-mute)}
+/* pricing */
+.prices{display:grid;gap:16px}
+@media(min-width:900px){.prices{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+.price{display:flex;flex-direction:column;position:relative}
+.price .amt{font:400 3rem/1 var(--dj-serif);color:var(--dj-brand-d);margin:14px 0 4px}
+.price .amt small{font:600 15px var(--dj-sans);color:var(--dj-mute)}
+.price .sub{font-weight:600;color:var(--dj-ink2);margin:0 0 12px}
+.price ul{list-style:none;padding:0;margin:6px 0 20px;display:grid;gap:8px;font-size:15px;color:var(--dj-ink2)}
+.price ul li{display:flex;gap:9px}.price ul .ic{color:var(--dj-brand);margin-top:4px}
+.price .btn{margin-top:auto}
+.price.feat{border-color:rgba(207,162,68,.75);box-shadow:0 0 0 1px rgba(207,162,68,.35),0 26px 50px -26px rgba(125,90,18,.45);background:radial-gradient(90% 50% at 50% 0%,rgba(240,211,138,.18),transparent 70%),#fff}
+.flag{position:absolute;top:-12px;left:22px;padding:4px 12px;border-radius:999px;background:var(--dj-gold-g);color:#2b1d02;font-size:12px;font-weight:700;letter-spacing:.05em}
+.price.fd{background:linear-gradient(180deg,var(--navy2),var(--navy));border-color:rgba(207,162,68,.4);color:#e9ecf5}
+.price.fd h3{color:#fff}.price.fd .amt{color:#fff;font-size:2.3rem}.price.fd .sub,.price.fd ul{color:#c3cadc}.price.fd ul .ic{color:var(--dj-gold-hi)}
+.price.fd p{color:#b9c1d6}
+.fine{font-size:13.5px;color:var(--dj-mute);margin-top:16px}
+/* how */
+.how{counter-reset:s}
+.how .card{position:relative;padding-top:56px}
+.how .num{position:absolute;top:18px;left:24px;font:italic 400 2rem/1 var(--dj-serif);color:var(--dj-gold)}
 /* faq */
-.faq details p{padding:0 16px 16px;font-size:var(--t-s);color:var(--ink2)}
-
-/* final cta + footer */
-.final{margin-top:var(--sp7);padding:var(--sp6) 0;border-top:1px solid var(--line);text-align:left}
-.final .cta{max-width:560px}
-footer{padding:var(--sp5) 0 var(--sp6);background:#06080f;border-top:1px solid var(--line);font-size:var(--t-s);color:var(--mute)}
-footer p+p{margin-top:6px;font-size:var(--t-xs)}
-
-/* sticky call bar (mobile). Body has matching padding-bottom, so it never covers content. */
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr auto;gap:8px;
- padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(8,11,22,.96);border-top:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.callbar .btn{min-height:52px;font-size:var(--t-m)}
-.callbar .btn.o{padding:0 16px}
-.callbar .btn.o svg.i{width:22px;height:22px}
-
-/* ---------- larger screens ---------- */
-@media (min-width:640px){
- h1{font-size:var(--t-3xl)}
- h2{font-size:var(--t-2xl)}
- .cta{grid-template-columns:1fr 1fr}
- .grid.three{grid-template-columns:repeat(3,1fr)}
- .never{grid-template-columns:repeat(2,1fr)}
- .never li{flex-direction:column;align-items:flex-start}
- .steps{grid-template-columns:repeat(3,1fr)}
- .steps li{padding:64px var(--sp4) var(--sp4)}
-}
-@media (min-width:960px){
- :root{--bar-h:0px}
- body{font-size:1.0625rem}
- .callbar{display:none}
- .btn.top-call{display:inline-flex;min-height:44px;padding:8px 14px;font-size:var(--t-s)}
- h1{font-size:3.25rem}
- .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;padding:var(--sp5) 0 var(--sp8)}
- .hero .callcard{justify-self:end;transform:rotate(1deg)}
- section{padding-top:var(--sp8)}
- .split{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp7);align-items:start}
- .featured{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp3)}
- .featured .trade{display:flex;flex-direction:column}
- .featured .trade .btn{margin-top:auto}
- .featured .trade .does{margin-bottom:var(--sp4)}
- .swipe{display:none}
- .faq .narrow{max-width:none;display:grid;grid-template-columns:340px 1fr;gap:0 var(--sp7);align-items:start}
- .faq .qs details:first-child{margin-top:0}
- .who{grid-template-columns:320px 1fr;gap:var(--sp7)}
- .price-wrap{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp7);align-items:start}
- .never{grid-template-columns:repeat(3,1fr)}
-}
-@media (max-width:959px){
- .featured{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:var(--sp3);margin:var(--sp5) -20px 0;padding:0 20px 8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
- .featured .trade{scroll-snap-align:start;display:flex;flex-direction:column}
- .featured .trade .btn{margin-top:auto}
- .featured .trade .does{margin-bottom:var(--sp4)}
- .swipe{display:block}
- .hero .callcard{display:none}
- .price-wrap{display:grid;gap:var(--sp5)}
- .price-wrap .price{order:-1;margin-top:var(--sp4)}
-}
-/* ---------- demo widget, start form ---------- */
-.trade button.btn{width:100%;cursor:pointer}
-.demo-note{position:fixed;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:calc(var(--bar-h) + 12px + env(safe-area-inset-bottom));z-index:45;max-width:420px;margin:0 auto;padding:12px 44px 12px 14px;border:1px solid var(--gold);border-radius:var(--r);background:var(--n2);color:var(--ink);font-size:var(--t-s);line-height:1.4;box-shadow:0 10px 30px rgba(0,0,0,.45);display:none}
-.demo-note.on{display:block}
-.demo-note .demo-x{position:absolute;top:4px;right:4px;width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--ink2);font:400 22px/1 var(--sans);cursor:pointer}
-.demo-note .demo-x:hover,.demo-note .demo-x:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
-@media (min-width:960px){.demo-note{left:auto;right:24px;bottom:24px;margin:0;width:380px}}
-.demo-note a{color:var(--gold);text-decoration:underline}
-body.demo-open .callbar{display:none}
-body.demo-open .demo-note{bottom:calc(104px + env(safe-area-inset-bottom))}
-@media (min-width:960px){body.demo-open .demo-note{right:24px;bottom:120px}}
-.start{margin-top:var(--sp5);padding:var(--sp5) var(--sp4);border:1px solid var(--line);border-radius:14px;background:var(--n1)}
-.start h3{font-size:var(--t-l)}
-.start form{display:grid;gap:var(--sp3);margin-top:var(--sp4)}
-.start label{display:grid;gap:6px;font-weight:700;font-size:var(--t-s);color:var(--ink)}
-.start input,.start select{min-height:52px;padding:0 14px;font:600 var(--t-m)/1.3 var(--sans);color:var(--ink);background:var(--n2);border:1px solid var(--line);border-radius:var(--r);width:100%}
-.start input:focus,.start select:focus{border-color:var(--gold)}
-.start .hp{position:absolute;left:-5000px}
-.start button.btn{width:100%;cursor:pointer}
-.start .alt{display:grid;gap:var(--sp3);margin-top:var(--sp3)}
-.form-msg{margin-top:var(--sp3);padding:12px 14px;border-radius:var(--r);font-size:var(--t-s);display:none}
-.form-msg.ok{display:block;border:1px solid var(--gold);background:rgba(232,181,59,.1);color:var(--ink)}
-.form-msg.err{display:block;border:1px solid #e07a5f;background:rgba(224,122,95,.12);color:var(--ink)}
-.bonus{margin-top:var(--sp3);padding:10px 12px;border:1px dashed var(--gold);border-radius:var(--r);font-size:var(--t-s);color:var(--ink2)}
-.bonus b{color:var(--gold2)}
-@media (min-width:640px){.start .alt{grid-template-columns:1fr 1fr}}
-/* ---------- call-back slip: the form fills in a paper message slip as you type ---------- */
-.slip{position:relative;margin-top:var(--sp4);padding:14px 16px 12px;border-radius:6px;background:var(--paper);color:var(--paper-ink);box-shadow:0 4px 0 #b88a1e,0 10px 24px rgba(0,0,0,.35);transition:transform .12s ease,box-shadow .12s ease}
-.slip.press{transform:translateY(2px);box-shadow:0 2px 0 #b88a1e,0 6px 16px rgba(0,0,0,.35)}
-.slip::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:6px 6px 0 0;background:repeating-linear-gradient(90deg,var(--gold) 0 10px,var(--gold2) 10px 20px)}
-.slip-hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:2px;font:800 11px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-mute)}
-.slip-hd b{color:var(--paper-ink)}
-.slip ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
-.slip li{display:grid;grid-template-columns:62px 1fr 18px;align-items:center;gap:8px;min-height:30px;border-bottom:1px dashed var(--paper-line);font-size:var(--t-s)}
-.slip li span{font:700 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--paper-mute)}
-.slip li em{font:italic 600 var(--t-m)/1.25 var(--serif);color:var(--paper-ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.slip li.empty em{color:#a9b0bf;font-weight:400}
-.slip li em.ink{animation:slip-ink .28s ease-out}
-.slip li i{width:18px;height:18px;border-radius:50%;border:2px solid var(--paper-line);transition:background .2s,border-color .2s,transform .2s}
-.slip li.done i{background:var(--gold);border-color:#b88a1e;transform:scale(1);animation:slip-tick .32s cubic-bezier(.3,1.6,.5,1)}
-.slip-stamp{position:absolute;right:44px;top:50%;margin-top:-6px;padding:6px 12px;border:3px solid #1d2a4f;border-radius:4px;background:rgba(255,255,255,.82);font:900 20px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#1d2a4f;transform:rotate(-8deg) scale(.6);opacity:0;pointer-events:none}
-.slip.sent .slip-stamp{opacity:.9;transform:rotate(-8deg) scale(1);transition:transform .25s cubic-bezier(.3,1.6,.5,1),opacity .15s}
-.meter{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;margin-top:calc(var(--sp4) + 8px);padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--n2)}
-.meter-bars{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;min-width:0}
-.meter-bars b{height:8px;border-radius:2px;background:var(--n3);transition:background .25s}
-.meter-bars b.on{background:var(--gold);animation:meter-pop .3s cubic-bezier(.3,1.6,.5,1)}
-.meter-name{min-width:5.5em;text-align:right;font:800 11px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);white-space:nowrap}
-.meter-say{margin-top:6px;min-height:1.4em;font-size:var(--t-s);color:var(--ink2)}
-.start label.done>input,.start label.done>select{border-color:rgba(232,181,59,.55)}
-.start form.ready button.btn{animation:ready-nudge 1.6s ease-in-out 1}
-@keyframes slip-ink{from{opacity:0;transform:translateX(-4px)}to{opacity:1;transform:none}}
-@keyframes slip-tick{0%{transform:scale(.4)}100%{transform:scale(1)}}
-@keyframes meter-pop{0%{transform:scaleY(1)}40%{transform:scaleY(1.9)}100%{transform:scaleY(1)}}
-@keyframes ready-nudge{0%,100%{transform:none}20%{transform:translateY(-3px)}40%{transform:none}55%{transform:translateY(-2px)}70%{transform:none}}
-@media (prefers-reduced-motion:reduce){.slip,.slip.press{transition:none;transform:none}.slip li em.ink,.slip li.done i,.meter-bars b.on,.start form.ready button.btn{animation:none}.slip.sent .slip-stamp{transition:none}}
-/* Dojo Punch teaser */
-#punch-teaser .pt-grid{display:grid;gap:var(--sp6);align-items:center}
-.pt-em{font-style:normal;color:var(--gold2)}
-.pt-list{list-style:none;margin-top:var(--sp4)}
-.pt-list li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:var(--t-s);color:var(--ink2)}
-.pt-list li svg.i{width:20px;height:20px;color:var(--gold);margin-top:1px;flex:none}
-.pt-list li b{color:var(--ink)}
-.pt-cta{margin-top:var(--sp5)}
-.pt-fig{justify-self:center;max-width:360px;width:100%}
-.pt-fig img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
-.pt-fig figcaption{margin-top:8px;text-align:center;color:var(--mute);font-size:var(--t-xs)}
-@media (min-width:900px){#punch-teaser .pt-grid{grid-template-columns:1.1fr .9fr}}
-.chip.chip2{border-style:dashed}
-.chip.chip-es{background:rgba(232,181,59,.12)}
-.chip.chip-es b{color:var(--gold)}
-.pt-check{display:flex!important;flex-direction:row!important;align-items:center;gap:10px;font-weight:600}
-.pt-check input{width:22px;height:22px;min-height:0;flex:none}
-.fitgrid{display:grid;grid-template-columns:1fr;gap:var(--sp4)}@media(min-width:760px){.fitgrid{grid-template-columns:1fr 1fr}}.fitgrid a,.fit-note a{color:var(--gold2)}.fit-note{color:var(--mute);margin-top:var(--sp4)}</style>
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:linear-gradient(180deg,#fff,#fffdf9);border:1px solid var(--dj-line);border-radius:16px;box-shadow:var(--dj-sh)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;justify-content:space-between;padding:16px 18px;min-height:56px;font-weight:650;font-size:1.02rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--dj-line2);color:var(--dj-brand);font-size:20px;font-weight:500;transition:transform .3s var(--dj-ease)}
+.faq details[open] summary:after{transform:rotate(45deg);background:var(--dj-brand-ll)}
+.faq .a{padding:0 18px 18px;color:var(--dj-ink2)}
+.faq .a p{margin:0 0 8px}
+/* about */
+.about{display:grid;gap:22px;align-items:center}
+@media(min-width:860px){.about{grid-template-columns:1fr 1fr}}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.chips2 li{padding:8px 14px;border-radius:999px;border:1px solid var(--dj-line2);background:#fff;font-size:14px;font-weight:550;color:var(--dj-ink2)}
+/* start form */
+.start{display:grid;gap:26px}
+@media(min-width:900px){.start{grid-template-columns:.9fr 1.1fr;align-items:start}}
+form .row{display:grid;gap:12px}
+@media(min-width:560px){form .row.two{grid-template-columns:1fr 1fr}}
+label.f{display:block;font-size:14px;font-weight:600;color:var(--dj-ink2);margin-bottom:6px}
+form .card{display:grid;gap:14px}
+.sent{display:none;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:#e5f4ec;border:1px solid #bfe2cf;color:#1d6a44;font-weight:600}
+.sent.on{display:flex}
+.hp{position:absolute;left:-9999px}
+.contact-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.contact-list a{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#fff;text-decoration:none;font-weight:600}
+.contact-list a:hover{border-color:rgba(240,211,138,.6)}
+.contact-list .ic{color:var(--dj-gold-hi)}
+.contact-list small{display:block;font-weight:500;color:#aab3cc;font-size:12.5px}
+/* footer */
+footer{background:var(--navy);color:#aab3cc;padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px}
+footer a{color:#d6dbea}
+footer .cols{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer nav a{min-height:32px;display:inline-flex;align-items:center}
+footer p{margin:6px 0}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
-<!-- One consistent icon set: 24px grid, 2px stroke, round caps. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <defs>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></symbol>
-  <symbol id="i-voicemail" viewBox="0 0 24 24"><circle cx="6" cy="12" r="4"/><circle cx="18" cy="12" r="4"/><path d="M6 16h12"/></symbol>
-  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/><path d="M18 17v1a3 3 0 0 1-3 3h-3"/></symbol>
-  <symbol id="i-phone-off" viewBox="0 0 24 24"><path d="M10.7 13.3a16 16 0 0 0 3.4 2.6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 6.2"/><path d="M5.2 2.9A2 2 0 0 1 6.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L10 9.9"/><path d="M22 2 2 22"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
-  <symbol id="i-tag-x" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><path d="m8 8 5 5M13 8l-5 5"/></symbol>
-  <symbol id="i-wrench-x" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
-  <symbol id="i-card-x" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M15 14l4 4M19 14l-4 4"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
-  <symbol id="i-fist" viewBox="0 0 24 24"><path d="M6 11V7a2 2 0 0 1 4 0v3M10 10V6a2 2 0 0 1 4 0v4M14 10V7a2 2 0 0 1 4 0v6a8 8 0 0 1-8 8H9a5 5 0 0 1-5-5v-2a2 2 0 0 1 2-2h3"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
- </defs>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+ <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></symbol>
+ <symbol id="i-soon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></symbol>
+ <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 8v8M19 11v2"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
 </svg>
 
-<header class="hero" id="top">
- <div class="wrap">
-  <div class="top">
-   <a class="brand" href="#top" aria-label="Bella, top of page">
-    <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#0a0d18" stroke="#e8b53b" stroke-width="4"/><text x="32" y="43" font-family="Georgia,serif" font-size="30" font-weight="700" text-anchor="middle" fill="#e8b53b">B</text></svg>
-    Bella <span>· Your AI Guy</span>
-   </a>
-   <a class="btn g top-call" href="tel:+15418330643"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>541-833-0643</a>
-  </div>
-
-  <div class="hero-grid">
-   <div id="bella">
-    <p class="eyebrow">AI receptionist · Built to fit any business</p>
-    <!-- SWAP-TEST: broke. Headline ("A missed call is someone else's customer" / "Bella answers") + Marine vet setup line. -->
-    <h1>Every call answered, day or night.<em>Bella picks up.</em></h1>
-    <p class="sub">An AI receptionist tailored to your business, from a one-person shop to a team with a busy front desk. She answers every call, says she's an AI, and sends you who called and what they need. Jeremy sets her up around how you work.</p>
-    <div class="cta">
-     <a class="btn g" href="tel:+15418330643"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>Call Bella: 541-833-0643<small>Demo line. Play your own customer.</small></span></a>
-     <a class="btn o" href="#trades"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Hear your trade's demo</a>
-    </div>
-    <!-- Price chip: one line, reword here only. Full plan terms are in #price. -->
-    <a class="chip" href="#price"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>First week free, then $129/mo. Setup $199</a>
-    <a class="chip chip-es" href="#price"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span><b>Spanish-speaking callers?</b> Ask Jeremy about Spanish answering for your line.</span></a>
-    <a class="chip chip2" href="#punch-teaser"><svg class="i" aria-hidden="true"><use href="#i-fist"/></svg>New: Dojo Punch, a digital stamp card in Apple Wallet</a>
-   </div>
-
-   <!-- Desktop only: what callers hear on the demo line (first message of the live main-line agent). -->
-   <div class="callcard">
-    <div class="who-call"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><div><b>Bella</b><span>AI receptionist demo · 541-833-0643</span></div><span class="live">AI</span></div>
-    <p class="say"><i>Bella</i>"Hi, I'm Bella, an AI receptionist Jeremy built. This call is recorded. Want to hear what I'd do for your business, or should I get a message to Jeremy?"</p>
-    <p class="cap">Her actual greeting on the demo line today.</p>
-   </div>
-  </div>
- </div>
-</header>
+<header class="dj-header"><div class="dj-wrap">
+ <a class="brand" href="/" aria-label="Bella home"><span class="mk" aria-hidden="true">B</span><span><b>Bella</b><small>AI receptionist</small></span></a>
+ <nav class="hnav" aria-label="Main">
+  <a href="#demo">Hear her</a><a href="#what">What she does</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://jeremytheaiguy.com/front-desk">Multi-location</a>
+ </nav>
+ <span class="tsp"></span>
+ <a class="btn gold sm hcall" href="tel:+15418330643"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span class="long">Call Bella: (541) 833-0643</span><span class="short">Call Bella</span></a>
+ <button type="button" class="fx-snd" id="fx-snd" aria-pressed="true" aria-label="Sound effects on. Turn off"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="w" d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+</div></header>
 
 <main id="main">
-<div class="wrap">
-
-<!-- ===== big or small ===== -->
-    <section id="fit" aria-labelledby="fit-h">
-      <div class="sec-head">
-        <p class="eyebrow">Big or small</p>
-        <h2 id="fit-h">Tailored to your business, whatever its size.</h2>
-      </div>
-      <div class="grid two fitgrid">
-        <div class="card"><h3><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>Owner-run shops</h3><p>Bella catches the calls you miss while you're on a job, under a truck or with a client. First week free, then $129 a month. No contract.</p><p><a href="#price">See the shop plan</a></p></div>
-        <div class="card"><h3><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-headset"/></svg></span>Teams and multi-location</h3><p>Custom call scripts for each location or line, after-hours and overflow coverage, Spanish answering on request, and a summary of every call sent to whoever needs it. Built around your workflow, priced to fit.</p><p><a href="mailto:jeremy@dojoreceptionist.com?subject=Bella%20for%20our%20team">Ask for a custom quote</a></p></div>
-      </div>
-      <p class="fit-note">Jeremy works with businesses anywhere in the U.S. and sets up every Bella himself. <a href="https://jeremytheaiguy.com">More about Jeremy, your AI guy</a></p>
-    </section>
-
-    <!-- ===== three bad options ===== -->
-<section id="today" aria-labelledby="today-h">
- <div class="sec-head">
-  <p class="eyebrow">When you can't pick up</p>
-  <h2 id="today-h">Right now you have three bad options.</h2>
- </div>
- <div class="grid three">
-  <div class="card bad"><h3><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-voicemail"/></svg></span>Voicemail</h3><p>The caller with a leaking water heater hears a beep, and may dial the next number instead.</p></div>
-  <div class="card bad"><h3><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-headset"/></svg></span>An answering service</h3><p>A script read from somewhere else, set up through an online portal you fill out yourself.</p></div>
-  <div class="card bad"><h3><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone-off"/></svg></span>Let it ring</h3><p>You climb out from under the truck to a missed call, no name, and no idea what they needed.</p></div>
- </div>
- <!-- SWAP-TEST: broke ("Jeremy sets her up for you personally"). -->
- <div class="fourth"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span><p><b>Or Bella answers in your shop's name.</b>She gets the details and emails you. Jeremy sets her up for you personally, with your hours and your callers' questions.</p></div>
+<section class="hero dark" aria-labelledby="hero-h">
+ <div class="art" aria-hidden="true"><picture><source media="(max-width:760px)" srcset="/assets/bella-hero-m.webp"><img src="/assets/bella-hero.webp" alt="" width="1376" height="768" fetchpriority="high"></picture></div>
+ <div class="dj-wrap"><div class="copy">
+  <span class="onair dj-rise"><i aria-hidden="true"></i>Bella's line is live 24/7<span class="wave" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span></span>
+  <h1 id="hero-h" class="dj-rise" style="animation-delay:.06s">Every call answered, <em>day or night.</em></h1>
+  <p class="lede dj-rise" style="animation-delay:.12s">Bella is an AI receptionist for your business. She picks up 24/7, tells every caller she's an AI, and emails you who called and what they need. Jeremy sets her up around how you work.</p>
+  <div class="ctas dj-rise" style="animation-delay:.18s">
+   <a class="btn gold lg" href="tel:+15418330643"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call Bella: (541) 833-0643</a>
+   <a class="btn ghost lg" href="#demo"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Watch the 30-second demo</a>
+  </div>
+  <ul class="trust dj-rise" style="animation-delay:.24s">
+   <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Answers 24/7</li>
+   <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Says she's an AI on every call</li>
+   <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Set up in person from Lane County, Oregon</li>
+  </ul>
+ </div></div>
 </section>
 
-<!-- ===== one call ===== -->
-<section id="one-call" aria-labelledby="call-h">
- <div class="split">
-  <div>
-   <div class="sec-head">
-    <p class="eyebrow">One call, start to finish</p>
-    <h2 id="call-h">A real demo call from Nov 10, 8:33 AM.</h2>
-    <p class="lead">Coast Range Heating &amp; Air is a made-up shop. The call and the questions are real.</p>
+<section class="dark" id="demo" aria-labelledby="demo-h" style="padding-top:40px">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">Hear her</span><h2 id="demo-h">One missed call, <em>caught.</em></h2><p>The shop is closed, a customer calls, Bella picks up, and the team wakes up to the caller's details in their inbox. Or skip the video and call her yourself.</p></div>
+  <div class="demo">
+   <div class="screen rv">
+    <video id="promo" muted loop playsinline preload="none" poster="/assets/bella-poster.jpg" aria-label="30-second Bella demo: a customer calls after hours, Bella answers and emails the details">
+     <source src="https://jeremytheaiguy.com/front-desk/v/bella-30s-landscape.mp4?v=20261226" type="video/mp4">
+    </video>
+    <span class="tag">Sample call · fictional business</span>
    </div>
-   <ol class="call">
-    <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><div><b>Answers in the shop's name</b><p>Says it's an AI and that the call may be recorded.</p><span class="say"><i>AI</i>"Hi, thanks for calling Coast Range Heating &amp; Air (demo)! I'm the AI assistant, and this call may be recorded."</span></div></li>
-    <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg></span><div><b>Gets the name and reads the number back</b><p>Digit by digit, then waits for a yes. Then the address and the best time to call back.</p></div></li>
-    <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><div><b>Knows where you work</b><p>The caller said "Angels." It checked against the shop's towns.</p><span class="say"><i>AI</i>"Is the city Angels, or did you mean one of our service areas?"</span></div></li>
-    <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-alert"/></svg></span><div><b>Flags what's urgent</b><span class="say caller"><i>Caller</i>"I have an urgent no heat concern."</span><p style="margin-top:8px">The email went out with URGENT first in the subject line.</p></div></li>
-    <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><div><b>Emails you, then you call</b><p>You call back with the real answer when your hands are free.</p></div></li>
-   </ol>
-  </div>
-
-  <div id="summary">
-   <div class="sec-head">
-    <p class="eyebrow">What lands in your inbox</p>
-    <h2>The summary email.</h2>
-   </div>
-   <div class="mail" role="img" aria-label="Sample summary email. Subject: URGENT, no heat, small kids at home. Caller Dana, callback number read back, call back any time after noon.">
-    <div class="mail-bar"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Inbox · 8:34 AM</div>
-    <div class="mail-head">
-     <p class="mail-subj"><span class="tag">URGENT</span>No heat, small kids at home</p>
-     <div class="mail-from"><span class="av">DR</span><div><b>Bella</b><br>to you@yourshop.com</div></div>
+   <div class="rv" style="--d:.1s">
+    <ol class="steps">
+     <li><span class="n">1</span><div><b>A call you can't get to</b><span>You're on a job, with a client, or closed for the night. The call forwards to Bella.</span></div></li>
+     <li><span class="n">2</span><div><b>Bella answers in your name</b><span>She says she's an AI, that the call is recorded, and takes the caller's name, number and reason.</span></div></li>
+     <li><span class="n">3</span><div><b>The details land in your inbox</b><span>Right after the call. You call back with the real answer.</span></div></li>
+    </ol>
+    <div class="tbar" style="margin-top:24px">
+     <a class="btn gold" href="https://jeremytheaiguy.com/front-desk/watch"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Watch with sound</a>
+     <a class="btn ghost" href="tel:+15418330643"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call her yourself</a>
     </div>
-    <div class="mail-body">
-     <dl>
-      <dt>Shop</dt><dd>Coast Range Heating &amp; Air</dd>
-      <dt>Caller</dt><dd>Dana</dd>
-      <dt>Callback</dt><dd>541-···-··42 (read back, confirmed)</dd>
-      <dt>Where</dt><dd>Address confirmed</dd>
-      <dt>Reason</dt><dd>No heat</dd>
-      <dt>Urgency</dt><dd>URGENT, small kids at home</dd>
-      <dt>Call back</dt><dd>Afternoon, any time after noon</dd>
-     </dl>
-     <p class="sum">Dana's furnace quit overnight and there are two small kids in the house. She confirmed her number and address and asked for a call back any time after noon.</p>
-     <p class="tx">Full call transcript below ↓</p>
-    </div>
+    <p style="font-size:13.5px;margin-top:14px">The demo line is answered by Bella, an AI. Calls are recorded.</p>
    </div>
-   <p class="cap">Sample. Same fields as the real email; the caller is made up.</p>
   </div>
  </div>
 </section>
 
-<!-- ===== trades ===== -->
-<section id="trades" aria-labelledby="trades-h">
- <div class="sec-head">
-  <p class="eyebrow">Hear it</p>
-  <!-- SWAP-TEST: broke (Saturday water heater, first cold night with kids, fir on the house). -->
-  <h2 id="trades-h">Calls owner-run shops miss.</h2>
-  <p class="lead">Made-up shops, real voices, right on this page. Tap "Hear it," then the phone button, allow the mic, and call it like a customer: ask the hours, ask for a price, or leave a message.</p>
- </div>
- <div class="featured" id="featured-trades"></div>
- <p class="swipe" aria-hidden="true">Swipe for more trades →</p>
- <div class="tradepick">
-  <label for="trade-pick">Don't see your trade?<span>Pick it and the example below changes.</span></label>
-  <select id="trade-pick" class="trade-select"></select>
-  <div class="stage" id="trade-stage"></div>
- </div>
- <p class="fine">Not listed? Email <a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a> and I'll build one for the way your shop gets calls. Web demos run on ElevenLabs and may be recorded; see <a href="/privacy/">Privacy</a>.</p>
- <div class="demo-note" id="demo-note" role="status" aria-live="polite"><span class="demo-msg"></span><button type="button" class="demo-x" aria-label="Close this note">&times;</button></div>
- <script>
- (function(){
-  /* Each trade with an agent id gets an on-site "Hear it" demo (ElevenLabs widget). Add a trade by appending one object. */
-  var TRADES=[
-   {id:"plumbing",name:"Plumbing",featured:true,icon:"/assets/icons/plumbing.svg",badge:true,agent:"agent_4801m6ppvzrnfd7r73zggf3eypbx",
-    sit:"\"Water heater's leaking all over the garage, and it's Saturday morning.\"",
-    does:"asks if the water's shut off, how bad it is, the address, and when they can be reached, then emails you."},
-   {id:"hvac",name:"HVAC",featured:true,icon:"/assets/icons/hvac.svg",badge:true,agent:"agent_7201m6m3k17jepbv88ngghxnpg75",
-    sit:"\"Furnace quit on the first cold night, and we've got kids in the house.\"",
-    does:"asks what kind of system, whether there's any heat, the address, and how soon, then emails you, even at 10 p.m."},
-   {id:"auto",name:"Auto repair",featured:true,icon:"/assets/icons/auto-repair.svg",badge:true,agent:"agent_2901m6ppvtj3ebyrdzn5k5w7y78p",
-    sit:"\"Check-engine light came on on the way in. Can you look at it today?\"",
-    does:"gets year, make and model, what it's doing, whether it's drivable, and when they can bring it in, while you're under the lift."},
-   {id:"electrical",name:"Electrical",featured:true,icon:"/assets/icons/electrical.svg",badge:true,agent:"agent_5901m6m3jzp6f9frwzt67a55cbe3",
-    sit:"\"Half the house went dark in the windstorm, and the breaker won't reset.\"",
-    does:"asks which rooms are out, whether there's a burning smell, and the address. You decide who goes out."},
-   {id:"dispensary",name:"Dispensary",featured:true,icon:"/assets/icons/dispensary.svg",badge:true,agent:"agent_6601m732qh8ted69rqzd4qq1kxm5",
-    sit:"\"Cedar Hollow Cannabis? You still open tonight, and do I have to be 21?\"",
-    line:"Hours, directions and the 21+ rule. Never talks product, prices or deals."},
-   {id:"restaurant",name:"Restaurant",featured:true,icon:"/assets/icons/restaurant.svg",badge:true,agent:"agent_6901m6s7r2cafgv81eygz3kq03rs",
-    sit:"\"Fern Hollow Family Diner? Can I call in a to-go order for four, and do you have room for a party Saturday?\"",
-    does:"takes the to-go order and reads back the name and number. For a party it gets the date and headcount. You confirm."},
-   {id:"salon",name:"Salon",icon:"/assets/icons/salon.svg",badge:true,agent:"agent_3501m762zzkdex18y2a1kt4gxnzv",
-    sit:"\"Can I get a cut and color before my sister's wedding this Saturday?\"",
-    does:"takes their name, the service, the days that work, and a callback number. You confirm every appointment."},
-   {id:"barber",name:"Barber",icon:"/assets/icons/barber.svg",badge:true,agent:"agent_3101m7630163ex4afw7f74mxct41",
-    sit:"\"Got time for a fade at Copper Pine before my interview tomorrow morning?\"",
-    does:"takes their name, the cut, the days that work, and a callback number while you finish the client in the chair. You confirm every appointment."},
-   {id:"pet",name:"Pet grooming",icon:"/assets/icons/pet-grooming.svg",badge:true,agent:"agent_1701m6sehstre3pstxxvr7rxj0sw",
-    sit:"\"My dog rolled in something awful. Any chance Muddy Paws has a bath this week?\"",
-    does:"gets the breed and size, the service, the days that work, and a callback number. You set the appointment."},
-   {id:"exterior",name:"Exterior cleaning",icon:"/assets/icons/exterior-cleaning.svg",badge:true,agent:"agent_5401m762zmyaenfban9r0v0fgrff",
-    sit:"\"The roof's gone green, and the gutters are packed. Can you soft wash it before the rain?\"",
-    does:"gets the address and whether it's the roof, gutters, house or driveway, then emails you. You call back from the ground."},
-   {id:"tree",name:"Tree service",icon:"/assets/icons/tree-service.svg",badge:true,agent:"agent_0101m762zpmneth908dxysrfkqt9",
-    sit:"\"A fir came down on the house. Can somebody come look?\"",
-    does:"gets the address and whether a tree is on the house, then emails you. You decide who goes out."},
-   {id:"septic",name:"Septic service",icon:"/assets/icons/septic.svg",badge:true,agent:"agent_1201m762zqz4f3c8p8607h9133jh",
-    sit:"\"The tank's backing up into the yard, and the bathroom won't drain.\"",
-    does:"gets the address and whether it's a routine pump or a backup, then emails you. You decide who goes out."},
-   {id:"well",name:"Well and pump",icon:"/assets/icons/well-pump.svg",badge:true,agent:"agent_9701m762zsx4fm78e86kc04h5j5n",
-    sit:"\"No water this morning. The pump hums and quits.\"",
-    does:"gets the address, what the pump is doing, and a callback number, then emails you. You call back from the truck."},
-   {id:"fencing",name:"Fencing",icon:"/assets/icons/fencing.svg",badge:true,agent:"agent_0901m762zv9tecqraknhnfkgz93z",
-    sit:"\"We need fence along the pasture. Can you come look?\"",
-    does:"gets the address, about how much fence, and a callback number, then emails you. You call back when the tools are down."},
-   {id:"chimney",name:"Chimney sweep",icon:"/assets/icons/chimney-sweep.svg",badge:true,agent:"agent_1701m762zwz9et6b1yq3thmk5hr4",
-    sit:"\"First cold night's coming, and the chimney hasn't been swept. Can you fit us in before we light the stove?\"",
-    does:"gets the address, whether it's a sweep or a repair question, and a callback number, then emails you. You call back off the roof."}
-  ];
-  var featured=document.getElementById("featured-trades");
-  var stage=document.getElementById("trade-stage");
-  var pick=document.getElementById("trade-pick");
-  function node(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
-  function renderCard(t){
-   var card=node("div","trade");
-   card.setAttribute("data-trade",t.id);
-   var h=node("h3");
-   var img=document.createElement("img");
-   img.className="ticon";img.src=t.icon;img.alt="";img.width=40;img.height=40;
-   h.appendChild(img);
-   h.appendChild(document.createTextNode(t.name));
-   if(t.badge)h.appendChild(node("small",null,"Live demo"));
-   card.appendChild(h);
-   card.appendChild(node("p","sit",t.sit));
-   if(t.line){card.appendChild(node("p","does",t.line));}
-   else{var does=node("p","does");does.appendChild(node("b",null,"It "));does.appendChild(document.createTextNode(t.does));card.appendChild(does);}
-   if(t.agent){
-    var a=node("button","btn g");
-    a.type="button";
-    a.setAttribute("aria-label","Hear the "+t.name+" demo on this page");
-    a.innerHTML='<svg class="i" aria-hidden="true"><use href="#i-play"/></svg>';
-    a.appendChild(document.createTextNode("Hear it"));
-    a.addEventListener("click",function(){openDemo(t)});
-    card.appendChild(a);
-   }else card.appendChild(node("div","soon","Demo coming soon"));
-   return card;
-  }
-  /* On-site demo: one ElevenLabs widget, swapped per trade, script loaded on first tap only. */
-  var note=document.getElementById("demo-note");
-  var noteMsg=note?note.querySelector(".demo-msg"):null;
-  var CALL_BELLA='<a href="tel:+15418330643">Call Bella: 541-833-0643</a>';
-  /* Toast: auto-dismisses (6s by default), has a close button, never sits over the sticky call bar. */
-  function hideNote(){if(!note)return;clearTimeout(note._t);note.classList.remove("on");}
-  function showNote(html,ms){
-   if(!note||!noteMsg)return;
-   noteMsg.innerHTML=html;note.classList.add("on");clearTimeout(note._t);
-   note._t=setTimeout(hideNote,ms||6000);
-  }
-  if(note){
-   note.querySelector(".demo-x").addEventListener("click",hideNote);
-   /* Keep it up while someone is reading or tapping it. */
-   note.addEventListener("mouseenter",function(){clearTimeout(note._t);});
-   note.addEventListener("mouseleave",function(){note._t=setTimeout(hideNote,3000);});
-   note.addEventListener("focusin",function(){clearTimeout(note._t);});
-   document.addEventListener("keydown",function(e){if(e.key==="Escape")hideNote();});
-  }
-  /* The ElevenLabs widget renders its bubble in a shadow root. If nothing visible shows up, offer the phone line instead. */
-  function widgetVisible(w){
-   if(!w||!w.isConnected)return false;
-   if(!window.customElements||!customElements.get("elevenlabs-convai"))return false;
-   var r=w.shadowRoot;if(!r)return false;
-   var els=r.querySelectorAll("*");
-   for(var i=0;i<els.length;i++){var b=els[i].getBoundingClientRect();if(b.width>20&&b.height>20)return true;}
-   return false;
-  }
-  function fallback(t){
-   /* Give the sticky call bar back, since the widget that replaced it never showed up. */
-   var w=document.getElementById("demo-widget");if(w&&!widgetVisible(w)){document.body.classList.remove("demo-open");}
-   showNote("The "+t.name+" demo can't load in this browser. Hear Bella on the phone instead: "+CALL_BELLA+".",15000);
-  }
-  function micOK(){return !!(window.isSecureContext&&navigator.mediaDevices&&navigator.mediaDevices.getUserMedia);}
-  function openDemo(t){
-   if(!micOK()){
-    /* In-app browsers (X, Facebook, Instagram) hide the mic, so the voice demo can't start. Offer the phone line and Safari instead. */
-    var here=location.href.replace(/^https?:\/\//,"");
-    showNote('This app\'s built-in browser blocks the microphone, so the on-page demo can\'t start here. '+CALL_BELLA+' instead, or <a href="x-safari-https://'+here.split('#')[0]+'#trades">open this page in Safari</a> (or use the share menu, then Open in Browser).',20000);
-    return;
-   }
-   var old=document.getElementById("demo-widget");if(old&&old.parentNode)old.parentNode.removeChild(old);
-   var w=document.createElement("elevenlabs-convai");
-   w.id="demo-widget";
-   w.setAttribute("agent-id",t.agent);
-   w.setAttribute("variant","expanded");
-   w.setAttribute("dismissible","true");
-   w.setAttribute("action-text","Hear the "+t.name+" demo");
-   w.setAttribute("start-call-text","Start the call");
-   w.setAttribute("end-call-text","End call");
-   w.setAttribute("avatar-orb-color-1","#e8b53b");
-   w.setAttribute("avatar-orb-color-2","#f6d27a");
-   document.body.appendChild(w);
-   document.body.classList.add("demo-open");
-   var failed=false;
-   if(!document.getElementById("el-widget-js")){var sc=document.createElement("script");sc.id="el-widget-js";sc.async=true;sc.src="https://unpkg.com/@elevenlabs/convai-widget-embed";sc.onerror=function(){failed=true;if(sc.parentNode)sc.parentNode.removeChild(sc);fallback(t);};document.body.appendChild(sc);}
-   showNote(t.name+" demo is loading at the bottom right. Tap the phone button and allow the mic. No sound? "+CALL_BELLA+".",6000);
-   /* Check twice; slow phones can take a few seconds to draw the bubble. */
-   clearTimeout(openDemo._chk);
-   openDemo._chk=setTimeout(function(){
-    if(failed||widgetVisible(w))return;
-    openDemo._chk=setTimeout(function(){if(!failed&&!widgetVisible(w))fallback(t);},4000);
-   },4000);
-  }
-  function show(id){
-   stage.querySelectorAll(".trade").forEach(function(card){
-    var on=card.getAttribute("data-trade")===id;
-    card.classList.toggle("on",on);
-    card.setAttribute("aria-hidden",on?"false":"true");
-    if(on)card.removeAttribute("inert");else card.setAttribute("inert","");
-   });
-  }
-  TRADES.forEach(function(t){
-   var opt=document.createElement("option");opt.value=t.id;opt.textContent=t.name;pick.appendChild(opt);
-   if(t.featured)featured.appendChild(renderCard(t));
-   stage.appendChild(renderCard(t));
-  });
-  /* Email links use these ids. Aliases cover the longer slugs. */
-  var ALIASES={"auto-repair":"auto","exterior-cleaning":"exterior","tree-service":"tree","septic-service":"septic","well-and-pump":"well","well-pump":"well","chimney-sweep":"chimney","pet-grooming":"pet"};
-  function canon(raw){
-   var key=String(raw||"").replace(/^\s+|\s+$/g,"").toLowerCase();
-   if(!key) return "";
-   if(ALIASES[key]) key=ALIASES[key];
-   for(var i=0;i<TRADES.length;i++) if(TRADES[i].id===key) return key;
-   return "";
-  }
-  function linkedTrade(){
-   var q=null;try{q=new URLSearchParams(window.location.search).get("trade");}catch(e){q=null;}
-   if(q!=null&&String(q).replace(/^\s+|\s+$/g,"")!=="") return canon(q)||"salon";
-   var m=/^trade-(.+)$/i.exec((window.location.hash||"").replace(/^#/,""));
-   if(m){var f="";try{f=decodeURIComponent(m[1]);}catch(e2){f=m[1];}return canon(f)||"salon";}
-   return "salon";
-  }
-  function fromLink(){
-   var q=null;try{q=new URLSearchParams(window.location.search).get("trade");}catch(e){q=null;}
-   if(q!=null&&String(q).replace(/^\s+|\s+$/g,"")!=="") return true;
-   return /^#trade-/i.test(window.location.hash||"");
-  }
-  var initial=linkedTrade();pick.value=initial;show(initial);
-  function focusExample(){var el=document.querySelector(".tradepick");if(el&&el.scrollIntoView) el.scrollIntoView({block:"start"});}
-  if(fromLink()){focusExample();window.addEventListener("load",function(){focusExample();if(window.requestAnimationFrame) requestAnimationFrame(focusExample);});}
-  pick.addEventListener("change",function(){show(pick.value)});
- })();
- </script>
-</section>
-
-<!-- ===== two nevers, plus payment by secure link ===== -->
-<section id="never" aria-labelledby="never-h">
- <div class="sec-head">
-  <p class="eyebrow">Straight talk</p>
-  <h2 id="never-h">Two things she never does, and how she takes payment.</h2>
-  <p class="lead">Every caller hears that she's an AI and that the call may be recorded. She takes the message; you make the call.</p>
- </div>
- <ul class="never">
-  <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-tag-x"/></svg></span><div><b>Never quotes a price</b><span>Pushed for a number, she says you'll give the real one when you call back.</span></div></li>
-  <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-wrench-x"/></svg></span><div><b>Never diagnoses</b><span>No "sounds like your igniter." She writes down what the caller sees and hears.</span></div></li>
-  <li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><div><b>Takes payment by secure link</b><span>She texts or emails the customer a secure payment link. She never asks for or hears card numbers on the call.</span></div></li>
- </ul>
- <p class="yours"><b>You stay in charge:</b> you confirm every appointment and approve every job.</p>
-</section>
-
-
-<!-- ===== Dojo Punch teaser (add-on). Example shop is fictional. No price shown. ===== -->
-<section id="punch-teaser" aria-labelledby="punch-h">
- <div class="pt-grid">
-  <div class="sec-head">
-   <p class="eyebrow">Bonus round · Add-on</p>
-   <h2 id="punch-h">Bella catches the call. <em class="pt-em">Dojo Punch</em> brings the walk-in back.</h2>
-   <p class="lead">A digital stamp card that lives in your customer's Apple Wallet, right next to their boarding passes and tickets. No app to download, and no paper card to lose.</p>
-   <ul class="pt-list">
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>They scan a QR code at your counter</b> and tap Add to Apple Wallet. That's the whole sign-up.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Every visit adds a stamp</b> to the card on their phone.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Your logo, your colors, your reward.</b> A free cut on the 10th visit, a free rotation on the 5th oil change, whatever fits your shop.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Not a repeat-visit shop?</b> Stamp referrals or returning years instead.</span></li>
-   </ul>
-   <div class="cta pt-cta">
-    <a class="btn g" href="/punch/"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>See the Wallet demo</a>
-    <a class="btn o" href="#start" id="pt-add"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg>Add it to my free week</a>
-   </div>
-   <p class="fine" style="margin-top:10px">Founding shops get free setup. Ask Jeremy for pricing.</p>
-  </div>
-  <figure class="pt-fig"><img src="/punch/punch-barber.jpg" alt="Example barber shop stamp card in Apple Wallet on an iPhone" loading="lazy"><figcaption>Example card. The shop is made up.</figcaption></figure>
- </div>
-</section>
-
-<!-- ===== how we start ===== -->
-<section id="how" aria-labelledby="how-h">
- <div class="sec-head">
-  <p class="eyebrow">How we start</p>
-  <!-- SWAP-TEST: broke (set up with you, not in a portal; Day 7 / Day 30 reports). -->
-  <h2 id="how-h">I set it up with you, not in a portal.</h2>
- </div>
- <ol class="steps">
-  <li><b>Tell me about your shop</b><span>A short form or a call: your hours, your services, the questions callers always ask.</span></li>
-  <li><b>I set it up with you</b><span>I set the call forwarding on your phone myself. You keep your number. We don't stop until a test call lands in your inbox.</span></li>
-  <li><b>Day 7 and Day 30</b><span>You get a one-page report on Day 7, and again on Day 30.</span></li>
- </ol>
-</section>
-
-<!-- ===== price ===== -->
-<section id="price" aria-labelledby="price-h">
- <div class="price-wrap">
-  <div>
-   <div class="sec-head">
-    <p class="eyebrow">Pricing</p>
-    <h2 id="price-h">The full plan, set up personally.</h2>
-    <p class="lead">$129 a month covers every missed call. After-hours coverage and reminder campaigns are listed under the plan.</p>
-   </div>
-   <div class="math" id="math">
-    <b>Run your own numbers</b>
-    <span class="big">$1,819/mo</span>
-    Auto repair example: 10 missed calls a week × 4.33 weeks × 40% new customers × 30% who'd book × $350 a job. Change every number for your trade.
-    <a class="btn o" href="/calculator/"><svg class="i" aria-hidden="true"><use href="#i-calc"/></svg>See what missed calls cost you</a>
-   </div>
-   <details>
-    <summary>What one missed call can cost (public estimates)</summary>
-    <div class="in">
-     <ul class="cost">
-      <li><b>HVAC, full system:</b> $17,040 national average in 2025, from invoiced residential installs on ServiceTitan. <a href="https://www.servicetitan.com/toolbox/state-of-the-trades/trends/hvac-replacement-cost-by-state" target="_blank" rel="noopener">ServiceTitan, May 18, 2026</a></li>
-      <li><b>Plumbing:</b> typical repair about $341; water heater install $800–$2,000. <a href="https://www.angi.com/articles/plumber-cost.htm" target="_blank" rel="noopener">Angi, Oct 14, 2026</a></li>
-      <li><b>Electrical panel replacement:</b> typically $518–$2,193. <a href="https://www.angi.com/articles/cost-replace-circuit-breaker-box.htm" target="_blank" rel="noopener">Angi, Oct 22, 2026</a></li>
-      <li><b>Septic pump-out:</b> $428 national average; most pay $292–$565. <a href="https://www.angi.com/articles/how-much-does-septic-tank-pumping-cost.htm" target="_blank" rel="noopener">Angi, Oct 14, 2026</a></li>
-       <li><b>Tree removal:</b> $750 national average; most pay $200–$2,000, and large or hazardous trees can reach $10,000. <a href="https://www.angi.com/articles/how-much-does-tree-removal-cost.htm" target="_blank" rel="noopener">Angi, Oct 22, 2026</a></li>
-      <li><b>Garage door:</b> typical repair $265 (<a href="https://www.angi.com/articles/most-common-garage-door-repair-costs.htm" target="_blank" rel="noopener">Angi, 2026</a>); replacement $1,231 (<a href="https://www.angi.com/articles/garage-door-replacement-cost.htm" target="_blank" rel="noopener">Angi, 2026</a>).</li>
-      <li><b>Appliance (refrigerator):</b> typical repair $275. <a href="https://www.angi.com/articles/how-much-does-refrigerator-repair-cost.htm" target="_blank" rel="noopener">Angi, Oct 15, 2026</a></li>
+<section id="what" aria-labelledby="what-h">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">What she does today</span><h2 id="what-h">Exactly this, and nothing <em>we haven't built.</em></h2><p>Bella covers the calls you can't. You keep every call you answer now.</p></div>
+  <div class="grid g2" style="align-items:start">
+   <div class="grid">
+    <div class="card lift"><span class="pill live">Live today</span>
+     <ul class="now">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Answers every call routed to her, 24/7.</b> Nights, weekends, lunch, and when you're slammed.</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Tells callers up front she's an AI</b> and that the call is recorded. She never pretends to be a person.</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Takes the details:</b> the caller's name, number and what they need, and reads the number back.</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Emails you each caller's details</b> right after the call, so nobody falls through the cracks.</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><div><b>Set up around your business:</b> your hours, services, service area and the questions callers always ask.</div></li>
      </ul>
-     <p class="fine">Public estimates, not quotes and not your prices. Before we go live I'll count your missed calls for a week, and we'll use your tickets.</p>
     </div>
-   </details>
+    <div class="card lift" style="--d:.08s"><span class="pill soon">Coming next</span>
+     <ul class="next">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-soon"/></svg><div>Text summaries to your phone</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-soon"/></svg><div>Booking straight into your calendar</div></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-soon"/></svg><div>Live transfer to you or your team</div></li>
+     </ul>
+     <p style="margin-top:10px;font-size:14px">Not part of Bella today. We'll say so here the day each one is built and tested.</p>
+    </div>
+   </div>
+   <div class="rv" style="--d:.1s">
+    <div class="mail" role="img" aria-label="Sample summary email from Bella: caller Dana, call back number, reason no heat, urgent, call back after noon">
+     <div class="bar"><i></i><i></i><i></i><span>Inbox · 8:34 AM</span><span class="new">NEW</span></div>
+     <div class="hd"><div class="from"><span class="mk">B</span><span><b style="color:var(--dj-ink)">Bella</b> to you@yourshop.com</span></div><p class="subj">URGENT · New caller: Dana · no heat</p></div>
+     <dl>
+      <dt>Business</dt><dd>Coast Range Heating &amp; Air</dd>
+      <dt>Caller</dt><dd><span class="hl">Dana</span></dd>
+      <dt>Call back</dt><dd><span class="hl">(541) 555-0142</span>, read back and confirmed</dd>
+      <dt>Reason</dt><dd><span class="hl">Furnace quit overnight</span></dd>
+      <dt>Urgency</dt><dd>Small kids at home</dd>
+      <dt>Best time</dt><dd>Any time after noon</dd>
+     </dl>
+     <p class="ft">Sample. The business and the caller are made up; the fields match the real email.</p>
+    </div>
+   </div>
   </div>
+ </div>
+</section>
 
-  <div class="price">
-   <span class="flag">First week free</span>
-   <div class="amt">$129<small>/month</small></div>
-   <p class="lede">$199 setup. No contract. No minimum.</p>
-   <ul>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>150 calls a month.</b> Spam, robocalls and hang-ups under 15 seconds don't count.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>No overage charges, ever.</b> Run over two months in a row and I'll call you to talk it through.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Free pause, up to 3 months a year.</b> One text or email; calls forward straight back to you; no restart fee.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Cancel the same day,</b> with no last-month charge.</span></li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>You keep your number.</b> I set up the forwarding with you.</span></li>
+<section id="why" style="padding-top:0" aria-labelledby="why-h">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">Why it matters</span><h2 id="why-h">A missed call is <em>someone else's customer.</em></h2><p>Callers who don't reach anyone often don't call back. These are the industry's own published numbers.</p></div>
+  <div class="stats">
+   <div class="stat lift"><b><span data-count="66">66</span>%</b><span>of auto service customers who couldn't get through never called back</span><small>Car Wars 2026 Mid-Year Review, via <a href="https://news.dealershipguy.com/p/dealership-phone-connections-improve-but-millions-of-high-intent-calls-still-go-uncaptured" rel="noopener">Car Dealership Guy</a>, Aug 2026</small></div>
+   <div class="stat lift" style="--d:.07s"><b><span data-count="54">54</span>%</b><span>of contractors take an hour or more to respond to a lead</span><small><a href="https://www.acca.org/news/release/acca-and-farmington-consulting-group-to-reveal-2026-contractor-of-the-future-study-results-in-free-w" rel="noopener">ACCA / Farmington</a>, Contractor of the Future, Nov 2026</small></div>
+   <div class="stat lift" style="--d:.14s"><b><span data-count="21">21</span>%</b><span>of after-6 p.m. calls booked by larger trade shops</span><small><a href="https://www.servicetitan.com/blog/data-call-booking-rates" rel="noopener">ServiceTitan call-booking data</a>, 2022</small></div>
+   <div class="stat lift" style="--d:.21s"><b><span data-count="31">31</span></b><span>in 100 calls to dental offices hung up before reaching a person</span><small><a href="https://www.patientprism.com/report/dental-patient-access-report/" rel="noopener">Patient Prism</a>, Dental Patient Access Report, Jul 2026</small></div>
+  </div>
+  <p class="fine">Want your own number? <a href="/calculator/">Run the Missed Call Math</a> for your trade.</p>
+ </div>
+</section>
+
+<section id="how" style="padding-top:0" aria-labelledby="how-h">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">How we start</span><h2 id="how-h">Set up with you, <em>not in a portal.</em></h2></div>
+  <div class="grid g3 how">
+   <div class="card lift"><span class="num">01</span><h3>Tell Jeremy how you work</h3><p>A short call or the form below: your hours, services, service area, and the questions callers always ask.</p></div>
+   <div class="card lift" style="--d:.07s"><span class="num">02</span><h3>He builds and tests Bella</h3><p>Jeremy sets up Bella and the call forwarding with you. You keep your number. We don't stop until a test call lands in your inbox.</p></div>
+   <div class="card lift" style="--d:.14s"><span class="num">03</span><h3>Bella answers, you call back</h3><p>Every call you can't get to gets answered, and every caller's details arrive by email.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="pricing" style="padding-top:0" aria-labelledby="pricing-h">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">Pricing</span><h2 id="pricing-h">Simple, <em>out in the open.</em></h2><p>Every Bella is set up personally by Jeremy.</p></div>
+  <div class="prices">
+   <article class="card price lift" aria-labelledby="p1">
+    <h3 id="p1">Bella</h3>
+    <div class="amt">$129<small> a month</small></div>
+    <p class="sub">+ $199 one-time setup</p>
+    <ul>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Answers your calls 24/7</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Each caller's details by email</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Set up and tested with you; you keep your number</li>
+    </ul>
+    <a class="btn" href="#start" data-plan="Bella"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>Get started</a>
+   </article>
+   <article class="card price feat lift" style="--d:.07s" aria-labelledby="p2">
+    <span class="flag">Most popular</span>
+    <h3 id="p2">Website + Bella</h3>
+    <div class="amt">$179<small> a month</small></div>
+    <p class="sub">+ $799 one-time website build · Bella's setup is free</p>
+    <ul>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Everything in Bella</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A website built around how your business works</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Set up to be found on Google and AI search</li>
+    </ul>
+    <a class="btn gold" href="#start" data-plan="Website + Bella"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>Get started</a>
+   </article>
+   <article class="card price fd lift" style="--d:.14s" aria-labelledby="p3">
+    <h3 id="p3">Bella Front Desk</h3>
+    <div class="amt">Custom quote</div>
+    <p class="sub">For multi-location groups and busy front desks</p>
+    <ul>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>After-hours and overflow for every location</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Summaries to the right inbox for each line</li>
+     <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Starts with a free Missed-Call Audit</li>
+    </ul>
+    <a class="btn gold" href="https://jeremytheaiguy.com/front-desk"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>See Bella Front Desk</a>
+   </article>
+  </div>
+  <p class="fine">Prices in U.S. dollars. Questions about a plan? Email <a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a>.</p>
+ </div>
+</section>
+
+<section style="padding-top:0" aria-labelledby="about-h">
+ <div class="dj-wrap">
+  <div class="card about rv" style="padding:30px">
+   <div><span class="eyebrow">Who builds it</span><h2 id="about-h" style="margin-bottom:.3em">Built by Jeremy, <em>your AI guy.</em></h2>
+    <p style="color:var(--dj-ink2)">Jeremy Alvarado founded Dojo Studios and built Bella. He's a U.S. Marine Corps veteran who runs his business on AI agents, and he sets up and tunes every Bella himself. Based in Lane County, Oregon, working with businesses anywhere in the U.S.</p>
+    <p style="margin-top:14px"><a href="https://jeremytheaiguy.com/">More about Jeremy at jeremytheaiguy.com</a></p>
+   </div>
+   <div><ul class="chips2" aria-label="Who Bella works for">
+    <li>Auto repair</li><li>HVAC</li><li>Plumbing</li><li>Electrical</li><li>Roofing</li><li>Salons &amp; barbers</li><li>Pet grooming</li><li>Cleaning</li><li>Landscaping</li><li>Tree service</li><li>Septic &amp; well</li><li>Property managers</li>
    </ul>
-   <p class="bonus"><b>Free bonus:</b> we claim your business in ChatGPT for you during your free week. <a href="#faq-chatgpt">What that means</a></p>
-   <a class="btn g" href="#start"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Start my free week</a>
-   <p class="fine" style="margin-top:10px">A short form, a call, or an email. There's no online checkout; I call you and set it up with you.</p>
+   <p style="margin-top:14px;font-size:14.5px;color:var(--dj-mute)">Serving Eugene, Springfield, Veneta, Cottage Grove, Junction City, Florence and the rest of Lane County, and businesses across the U.S.</p></div>
   </div>
  </div>
+</section>
 
- <!-- SWAP-TEST: after-hours and reminders — kept caps, DNC/opt-out, list-you-send, two nevers, secure payment link, and per-campaign prices; cut generic “win back customers” lines. -->
- <div class="more-plans">
-  <p class="eyebrow">Also on this page</p>
-  <p class="lead more-plans-lead">After-hours coverage, calls back to your past customers, and a weekly debrief.</p>
-  <div class="more-plans-grid">
-   <article class="price alt" id="after-hours" aria-labelledby="after-h">
-    <span class="flag">After hours</span>
-    <h3 id="after-h">After-hours Bella</h3>
-    <div class="amt">$49<small>/month</small></div>
-    <p class="lede">Bella answers only when you're closed: nights, weekends, and any other hours you don't pick up.</p>
-    <ul>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>60 calls a month.</b> Spam, robocalls and hang-ups under 15 seconds don't count.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>No overage charges, ever.</b> Run over two months in a row and I'll call you to talk it through.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>First week free.</b> Free pause, up to 3 months a year. Cancel the same day, with no last-month charge.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Same two nevers:</b> she never quotes a price and never diagnoses. She texts or emails a secure payment link, and never asks for or hears card numbers.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>You keep your number.</b> I set the after-hours forwarding with you.</span></li>
-    </ul>
-    <a class="btn o" href="#start"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Start my free week</a>
-    <p class="fine" style="margin-top:10px">On the form or in your email, say you want the after-hours plan.</p>
-   </article>
-   <article class="price alt" id="reminders" aria-labelledby="remind-h">
-    <span class="flag">Per campaign</span>
-    <h3 id="remind-h">Reminder and win-back calls</h3>
-    <div class="amt">$99–$199<small>/campaign</small></div>
-    <p class="lede">Bella calls your past customers with a reminder you approve, like "your oil change is due" or "you're due for a septic pump."</p>
-    <ul>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>$99 for up to 100 contacts. $199 for up to 300.</b> Larger lists get a quote before we start.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>She only calls people who already did business with you.</b> You send the list. We don't buy or scrape one.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>She honors do-not-call requests and opt-outs.</b> Anyone who says stop is taken off and not called again.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>She never quotes a price</b> and never diagnoses.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Available on its own,</b> or as an add-on to a Bella plan. No monthly fee; you pay per campaign.</span></li>
-    </ul>
-    <a class="btn o" href="#start"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Ask about a campaign</a>
-    <p class="fine" style="margin-top:10px">There's no online checkout. Use the form or email me and say you want a reminder campaign.</p>
-   </article>
-   <article class="price alt wide" id="huddle" aria-labelledby="huddle-h">
-    <span class="flag">New · Add-on</span>
-    <h3 id="huddle-h">The Monday Huddle</h3>
-    <div class="amt">$49<small>/month, on top of a Bella plan</small></div>
-    <p class="lede">Bella catches the call. The Huddle makes sure you learn from it. Every Monday morning you get a short debrief from me: 3 wins, 3 misses that are on us, and 1 fix for the week.</p>
-    <ul>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Review asks after every job.</b> One tap sends your customer a short, ready-written text from your own phone with your Google review link.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>Review replies, drafted.</b> New reviews come to you with a reply ready to approve.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>One Google post a month.</b> Text me a photo and I'll post it with a short caption.</span></li>
-     <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span><b>We ask every customer,</b> not just the happy ones. No fake reviews, and no rewards for them.</span></li>
-    </ul>
-    <a class="btn o" href="/huddle/"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>See a sample Huddle</a>
-    <p class="fine" style="margin-top:10px">No contract. Cancel anytime by email or call.</p>
-   </article>
+<section id="faq" style="padding-top:0" aria-labelledby="faq-h">
+ <div class="dj-wrap">
+  <div class="sec-h rv"><span class="eyebrow">FAQ</span><h2 id="faq-h">Straight <em>answers.</em></h2></div>
+  <div class="faq">
+   <details class="lift"><summary>Does Bella tell callers she's an AI?</summary><div class="a"><p>Yes. At the start of every call Bella says she's an AI and that the call is recorded. She never pretends to be a person.</p></div></details>
+   <details class="lift"><summary>What does Bella do today?</summary><div class="a"><p>She answers every call routed to her, 24/7, takes the caller's name, number and reason, and emails you each caller's details right after the call.</p></div></details>
+   <details class="lift"><summary>Can she text me, book into my calendar, or transfer calls?</summary><div class="a"><p>Not today. Text summaries, calendar booking and live transfer are coming. Until then, every caller's details arrive by email, and you call back.</p></div></details>
+   <details class="lift"><summary>How much does it cost?</summary><div class="a"><p>Bella is $129 a month plus a one-time $199 setup. With a website it's $799 one-time plus $179 a month, and Bella's setup is free. Multi-location groups get a custom quote through <a href="https://jeremytheaiguy.com/front-desk">Bella Front Desk</a>.</p></div></details>
+   <details class="lift"><summary>Do I keep my phone number?</summary><div class="a"><p>Yes. Calls you can't pick up forward to Bella, and Jeremy sets up the forwarding with you.</p></div></details>
+   <details class="lift"><summary>Will callers' details stay private?</summary><div class="a"><p>Caller details are used only to send you your summaries. We don't sell them or share them. See <a href="/privacy/">Privacy</a>.</p></div></details>
+   <details class="lift"><summary>I run several locations. Is Bella for me?</summary><div class="a"><p>Yes. <a href="https://jeremytheaiguy.com/front-desk">Bella Front Desk</a> covers after-hours and overflow across locations and departments, and it starts with a free Missed-Call Audit.</p></div></details>
+   <details class="lift"><summary>Where are you based?</summary><div class="a"><p>Veneta, in Lane County, Oregon. Jeremy works with businesses across Lane County and anywhere in the U.S.</p></div></details>
   </div>
  </div>
+</section>
 
- <!-- SWAP-TEST: broke (Jeremy calls you back himself; five fields; call or email instead). -->
- <div class="start" id="start">
-  <h3>Start my free week</h3>
-  <p class="fine">Five quick answers. Jeremy calls you back himself to set it up. No card, no checkout.</p>
-  <div class="slip" id="slip" aria-hidden="true">
-   <div class="slip-hd"><b>While you were out</b><span>for Jeremy</span></div>
-   <ol>
-    <li class="empty" data-f="name"><span>Who</span><em>your name</em><i></i></li>
-    <li class="empty" data-f="shop"><span>Shop</span><em>your shop</em><i></i></li>
-    <li class="empty" data-f="trade"><span>Trade</span><em>pick one below</em><i></i></li>
-    <li class="empty" data-f="phone"><span>Number</span><em>your number</em><i></i></li>
-    <li class="empty" data-f="best_time"><span>When</span><em>a good time</em><i></i></li>
-   </ol>
-   <div class="slip-stamp">Sent</div>
+<section class="dark" id="start" aria-labelledby="start-h">
+ <div class="dj-wrap start">
+  <div class="rv">
+   <span class="eyebrow">Get started</span>
+   <h2 id="start-h">Let's get your calls <em>answered.</em></h2>
+   <p>Send a few details and Jeremy will get back to you to set Bella up with you. Or call Bella and hear her for yourself.</p>
+   <ul class="contact-list">
+    <li><a href="tel:+15418330643"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>(541) 833-0643<small>Call Bella, the AI demo line</small></span></a></li>
+    <li><a href="mailto:jeremy@dojoreceptionist.com?subject=Bella%20for%20my%20business"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>jeremy@dojoreceptionist.com<small>Email Jeremy</small></span></a></li>
+   </ul>
   </div>
-  <div class="meter" aria-hidden="true"><div class="meter-bars"><b></b><b></b><b></b><b></b><b></b></div><span class="meter-name" id="meter-name">0 of 5</span></div>
-  <p class="meter-say" id="meter-say" aria-live="polite">A blank slip. Jeremy can't call a blank slip.</p>
-  <form id="start-form" action="https://formsubmit.co/9dd86b5fea31b28520d40e9e373e117f" method="POST" novalidate>
-   <input type="hidden" name="_subject" value="Free week request - Bella">
-   <input type="hidden" name="_template" value="table">
-   <input type="hidden" name="_captcha" value="false">
-   <input type="hidden" name="_next" value="https://dojoreceptionist.com/?sent=1#start">
-   <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-   <label>Your name<input name="name" autocomplete="name" required></label>
-   <label>Shop name<input name="shop" autocomplete="organization" required></label>
-   <label>Trade<select name="trade" id="start-trade" required><option value="">Pick one</option></select></label>
-   <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-   <label>Best time to call<input name="best_time" placeholder="e.g. weekdays after 3" required></label>
-   <label class="pt-check"><input type="checkbox" name="add_dojo_punch" value="yes" id="start-punch">Add Dojo Punch, a digital stamp card in Apple Wallet (founding shops: free setup)</label>
-   <button class="btn g" type="submit"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Send it to Jeremy</button>
+  <form class="rv" style="--d:.1s" id="start-form" action="https://formsubmit.co/9dd86b5fea31b28520d40e9e373e117f" method="POST">
+   <div class="card" style="background:#fff;border-color:var(--dj-line);color:var(--dj-ink)">
+    <div class="sent" id="sent" role="status"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Thanks. Jeremy has your details and will be in touch.</div>
+    <input type="hidden" name="_subject" value="New Bella request from dojoreceptionist.com">
+    <input type="hidden" name="_next" value="https://dojoreceptionist.com/?sent=1#start">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="row two">
+     <div><label class="f" for="f-name">Your name</label><input id="f-name" type="text" name="name" autocomplete="name" required></div>
+     <div><label class="f" for="f-biz">Business name</label><input id="f-biz" type="text" name="business" autocomplete="organization" required></div>
+    </div>
+    <div class="row two">
+     <div><label class="f" for="f-phone">Phone</label><input id="f-phone" type="tel" name="phone" autocomplete="tel" required></div>
+     <div><label class="f" for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email"></div>
+    </div>
+    <div><label class="f" for="f-plan">What are you interested in?</label>
+     <select id="f-plan" name="interested_in"><option>Bella</option><option>Website + Bella</option><option>Bella Front Desk (multi-location)</option><option>Not sure yet</option></select></div>
+    <div><label class="f" for="f-note">Anything Jeremy should know? <span style="font-weight:500;color:var(--dj-mute)">(optional)</span></label><textarea id="f-note" name="notes" rows="3" placeholder="Your trade, your hours, when calls get missed"></textarea></div>
+    <button class="btn lg" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>Send to Jeremy</button>
+    <p style="margin:0;font-size:13px;color:var(--dj-mute)">Goes straight to Jeremy's inbox. Used only to get back to you.</p>
+   </div>
   </form>
-  <div class="form-msg" id="start-msg" role="status" aria-live="polite"></div>
-  <div class="alt">
-   <a class="btn o" href="tel:+15418330643"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call Bella: 541-833-0643</a>
-   <a class="btn o" href="mailto:jeremy@dojoreceptionist.com?subject=Free%20week%20of%20Dojo%20Receptionist%20for%20my%20shop"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email Jeremy</a>
-  </div>
-  <p class="fine">Your answers go only to Jeremy's inbox. See <a href="/privacy/">Privacy</a>.</p>
- </div>
- <script>
- (function(){
-  var f=document.getElementById("start-form"),msg=document.getElementById("start-msg"),sel=document.getElementById("start-trade");
-  if(!f) return;
-  var names=["Plumbing","HVAC","Auto repair","Electrical","Dispensary","Restaurant","Salon","Barber","Pet grooming","Exterior cleaning","Tree service","Septic service","Well and pump","Fencing","Chimney sweep","Other"];
-  names.forEach(function(n){var o=document.createElement("option");o.value=n;o.textContent=n;sel.appendChild(o);});
-  function say(cls,html){msg.className="form-msg "+cls;msg.innerHTML=html;}
-  if(/[?&]sent=1/.test(location.search)) say("ok","Got it. Jeremy will call you at the time you picked.");
-  var fallback=' Please <a href="tel:+15418330643">call 541-833-0643</a> or <a href="mailto:jeremy@dojoreceptionist.com">email jeremy@dojoreceptionist.com</a>.';
-  f.addEventListener("submit",function(e){
-   e.preventDefault();
-   var data={},missing=false;
-   Array.prototype.forEach.call(f.elements,function(el){if(!el.name)return;data[el.name]=el.value.trim();if(el.required&&!data[el.name])missing=true;});
-   if(missing){say("err","Please fill in all five boxes.");return;}
-   if(data._honey){say("ok","Thanks!");return;}
-   var btn=f.querySelector("button");btn.disabled=true;say("ok","Sending…");
-   fetch("https://formsubmit.co/ajax/9dd86b5fea31b28520d40e9e373e117f",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
-    .then(function(r){return r.json().catch(function(){return {};}).then(function(j){return {ok:r.ok,j:j};});})
-    .then(function(x){
-     if(x.ok&&(x.j.success===true||x.j.success==="true")){if(window.__slipSent)window.__slipSent();f.reset();say("ok","Got it. Jeremy will call you at the time you picked.");}
-     else{say("err","That didn't go through."+fallback);}
-    })
-    .catch(function(){say("err","That didn't go through."+fallback);})
-    .then(function(){btn.disabled=false;});
-  });
- })();
- </script>
- <script>
-/* Call-back slip. The form still works on its own; this only mirrors it onto a paper slip and a five-step meter. */
-(function(){
- var f=document.getElementById("start-form"),slip=document.getElementById("slip");
- if(!f||!slip) return;
- var bars=slip.parentNode.querySelectorAll(".meter-bars b"),nameEl=document.getElementById("meter-name"),sayEl=document.getElementById("meter-say");
- var order=["name","shop","trade","phone","best_time"],sent=false,lastCount=-1,pressT=0;
- var EMPTY={name:"your name",shop:"your shop",trade:"pick one below",phone:"your number",best_time:"a good time"};
- var GOT={name:"Got a name. Nice to meet you.",shop:"Now he knows the shop.",trade:"He'll know which questions your callers ask.",phone:"A number he can actually dial.",best_time:"And when to call. No phone tag."};
- function digits(v){return (v||"").replace(/\D/g,"");}
- function fmtPhone(v){var d=digits(v);if(d.length===11&&d[0]==="1")d=d.slice(1);if(d.length<4)return d;if(d.length<7)return d.slice(0,3)+"-"+d.slice(3);return d.slice(0,3)+"-"+d.slice(3,6)+"-"+d.slice(6,10)+(d.length>10?" "+d.slice(10):"");}
- function ok(n,v){if(n==="phone"){var d=digits(v);return d.length>=10;}return v.trim().length>0;}
- function field(n){return f.elements[n];}
- function render(changed){
-  var count=0,lastNew=null;
-  order.forEach(function(n){
-   var el=field(n),v=el?el.value:"",li=slip.querySelector('li[data-f="'+n+'"]'),em=li.querySelector("em"),good=ok(n,v);
-   var text=v.trim()?(n==="phone"?fmtPhone(v):v.trim()):EMPTY[n];
-   if(n==="phone"&&v.trim()&&!good)text=fmtPhone(v)+" …";
-   if(em.textContent!==text){em.textContent=text;if(n===changed){em.classList.remove("ink");void em.offsetWidth;em.classList.add("ink");}}
-   li.classList.toggle("empty",!v.trim());
-   var was=li.classList.contains("done");li.classList.toggle("done",good);
-   if(good&&!was&&n===changed)lastNew=n;
-   if(el&&el.parentNode)el.parentNode.classList.toggle("done",good);
-   if(good)count++;
-  });
-  for(var i=0;i<bars.length;i++)bars[i].classList.toggle("on",i<count);
-  nameEl.textContent=count===5?"Ready":count+" of 5";
-  f.classList.toggle("ready",count===5);
-  if(count!==lastCount||lastNew){
-   var msg;
-   if(count===5)msg="That's the whole slip. Send it to Jeremy.";
-   else if(lastNew)msg=GOT[lastNew];
-   else if(count===0)msg="A blank slip. Jeremy can't call a blank slip.";
-   else if(changed==="phone"&&digits(field("phone").value).length)msg="A few more digits.";
-   else msg=(5-count)+" to go.";
-   if(sayEl.textContent!==msg)sayEl.textContent=msg;
-   lastCount=count;
-  }
- }
- function poke(e){
-  var n=e.target&&e.target.name;if(order.indexOf(n)<0)return;
-  if(sent){sent=false;slip.classList.remove("sent");}
-  slip.classList.add("press");clearTimeout(pressT);pressT=setTimeout(function(){slip.classList.remove("press");},90);
-  render(n);
- }
- f.addEventListener("input",poke);f.addEventListener("change",poke);
- /* The form resets after a good send. Keep the filled slip on screen with a SENT stamp until they type again. */
- window.__slipSent=function(){sent=true;slip.classList.add("sent");nameEl.textContent="Sent";sayEl.textContent="On Jeremy's desk. He'll call you at the time you picked.";};
- f.addEventListener("reset",function(){if(sent){setTimeout(function(){f.classList.remove("ready");order.forEach(function(n){var el=field(n);if(el&&el.parentNode)el.parentNode.classList.remove("done");});},0);}else setTimeout(function(){render(null);},0);});
- render(null);
-})();
- </script>
-</section>
-
-<!-- ===== who ===== -->
-<section id="who" aria-labelledby="who-h">
- <div class="who">
-  <div>
-   <p class="eyebrow">The guy who sets it up</p>
-   <h2 id="who-h" style="margin-top:8px">Jeremy Alvarado</h2>
-   <ul class="facts">
-    <li><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Dad</li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>U.S. Marine Corps, 2009–2015</li>
-    <li><svg class="i" aria-hidden="true"><use href="#i-fist"/></svg>Martial arts, his whole life</li>
-   </ul>
-  </div>
-  <div>
-   <!-- SWAP-TEST: broke (5'6", 200-pound man, the jab). -->
-   <p>I'm 5'6". When I teach a 200-pound man to throw a jab, I don't teach him my jab. I teach it to his reach, his weight, how his hand turns over.</p>
-   <p style="margin-top:12px">Your receptionist gets the same treatment. Not a general-purpose bot: your hours, your services, your regulars' questions, said the way you'd say them.</p>
-   <p style="margin-top:12px">I use one myself. If I can't get to the phone, my assistant takes your name and what you need, and I call you back within one business day.</p>
-   <p class="also"><b>Also on request:</b> Google profile cleanup, review replies (nothing posts until you OK it), and one-page websites.</p>
-  </div>
  </div>
 </section>
-
-<!-- ===== faq ===== -->
-<section id="faq" class="faq" aria-labelledby="faq-h">
- <div class="narrow">
- <div>
-  <p class="eyebrow">Asked across the counter</p>
-  <h2 id="faq-h" style="margin-top:8px">Questions owners ask.</h2>
- </div>
- <div class="qs">
-  <details><summary>Will callers know they're talking to an AI?</summary><p>Yes. It answers with your shop's name, says it's an AI and that the call may be recorded, then asks how it can help. It never pretends to be a person.</p></details>
-  <details><summary>Will my customers hate it?</summary><p>It only picks up the calls you miss, so your regulars still reach you the way they do now. Instead of a full voicemail box, they get your shop's name, an honest "I'm an AI," and someone writing down what they need. Call Bella at <a href="tel:+15418330643">541-833-0643</a> and judge for yourself.</p></details>
-  <details><summary>What if someone asks for a price?</summary><p>It won't make one up. It takes the caller's name, number and what they need, so you call back with the real answer.</p></details>
-  <details><summary>How do I get the message?</summary><p>By email, right after the call: name, number (read back to the caller), where they are, what they need, and when to call back. Urgent calls say URGENT up front. Text alerts are coming soon. Want to see one first? Call the demo line and ask, and Bella can email you a sample summary. Yours start once your shop is set up.</p></details>
-  <details><summary>Is recording calls legal?</summary><p>It depends on the state. Bella announces that the call may be recorded on every call, so that consent is asked for up front. This is not legal advice; check with your own advisor if you're unsure.</p></details>
-  <details><summary>Do I keep my phone number?</summary><p>Yes. I set up the forwarding on your phone with you, and you can turn it off anytime.</p></details>
-  <details><summary>Can I pause it for the slow season?</summary><p>Yes, free, for up to 3 months a year. One text or email starts it, your calls forward straight back to your shop, and there's no restart fee.</p></details>
-  <details id="faq-chatgpt"><summary>What's the free ChatGPT bonus?</summary><p>OpenAI just opened Businesses in ChatGPT, a beta where a business can claim a verified profile and keep its details current. If your shop is eligible, we claim it and fill in your details during your free week, at no charge. It's OpenAI's program, not ours: we don't control how ChatGPT shows or ranks businesses, and we can't promise it brings you calls.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes, the same day, with no last-month charge. Email <a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a> and I'll turn it off.</p></details>
-  <details><summary>What's the $49 after-hours plan?</summary><p>Bella answers only when you're closed: nights, weekends, and any other hours you don't pick up. It's $49 a month, with 60 calls, a first week free, and no overage charges. Cancel the same day. She still never quotes a price and never diagnoses. She texts or emails a secure payment link, and never asks for or hears card numbers. The $129 plan is the one that covers every missed call, including during the day.</p></details>
-  <details><summary>What are reminder and win-back calls?</summary><p>A one-time campaign: Bella calls people who already did business with you, with a reminder you approve. $99 for up to 100 contacts, $199 for up to 300. Larger lists get a quote first. She honors do-not-call requests and opt-outs. You send the list; we don't buy or scrape one. You can run a campaign with or without a Bella plan.</p></details>
- </div>
- </div>
-</section>
-
-<section class="final" aria-labelledby="final-h">
- <h2 id="final-h">Hear what your callers would hear.</h2>
- <p class="lead">Call Bella and pretend you're a customer of your own shop.</p>
- <div class="cta">
-  <a class="btn g" href="tel:+15418330643"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call 541-833-0643</a>
-  <a class="btn o" href="#start"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Start my free week</a>
- </div>
- <p class="fine">Or email jeremy@dojoreceptionist.com · I read every one myself.</p>
-</section>
-
-</div>
 </main>
 
-<footer><div class="wrap">
- <p><b style="color:var(--ink2)">Bella</b> · built by <a href="https://jeremytheaiguy.com">Jeremy, your AI guy</a> · <a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a></p>
- <p>Example callers and the shops in the demos are made up. Not legal advice. <a href="/calculator/">Missed Call Math</a> · <a href="/missed-call-log/">7-Day Missed Call Log</a> · <a href="/reach-check/">Reach Check</a> · <a href="/call-your-own-shop/">Call Your Own Shop</a> · <a href="/partners/">Partners</a> · <a href="/compare/">Compare</a> · <a href="/blog/">Blog</a> · <a href="/huddle/">Monday Huddle</a> · <a href="/punch/">Dojo Punch</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
-</div><div class="as-featured">
-<p class="as-featured-label">As featured on</p>
-<p class="as-featured-row">
-<a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" height="51" alt="Launched on Fazier" loading="lazy" /></a>
-<a href="https://smollaunch.com" target="_blank" rel="noopener"><img src="https://smollaunch.com/badges/featured.svg" alt="Featured on Smol Launch" loading="lazy" width="250" height="60" /></a>
-</p>
-</div>
-<style>
-.as-featured{flex:none;width:100%;margin-top:16px;text-align:center}
-.as-featured .as-featured-label{display:block;margin:0 0 8px;color:#e8b53b;font-size:12px;line-height:1.4;letter-spacing:.04em;font-weight:700}
-.as-featured .as-featured-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px;margin:0}
-.as-featured a{display:inline-flex;align-items:center;min-height:0;line-height:0;text-decoration:none}
-.as-featured img[alt="Featured on Smol Launch"]{height:40px;width:auto}
-</style>
-</footer>
+<footer><div class="dj-wrap">
+ <div class="cols">
+  <div><p><b style="color:#fff">Bella</b> · AI receptionist by Dojo Studios · Veneta, Oregon</p>
+   <p><a href="mailto:jeremy@dojoreceptionist.com">jeremy@dojoreceptionist.com</a> · <a href="tel:+15418330643">Call Bella (541) 833-0643</a></p>
+   <p style="font-size:12.5px">Bella is an AI. Calls to Bella are recorded. Example businesses and callers on this site are made up.</p></div>
+  <nav aria-label="Footer">
+   <a href="https://jeremytheaiguy.com/front-desk">Bella Front Desk</a><a href="/calculator/">Missed Call Math</a><a href="/blog/">Blog</a><a href="/compare/">Compare</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://jeremytheaiguy.com/">More from Dojo Studios</a>
+  </nav>
+ </div>
+</div></footer>
 
-<nav class="callbar" aria-label="Quick contact">
- <a class="btn g" href="tel:+15418330643"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Call Bella · 541-833-0643</a>
- <a class="btn o" href="mailto:jeremy@dojoreceptionist.com?subject=Free%20week%20of%20Dojo%20Receptionist%20for%20my%20shop" aria-label="Email Jeremy"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a>
-</nav>
-<script>(function(){var a=document.getElementById("pt-add");if(a)a.addEventListener("click",function(){var c=document.getElementById("start-punch");if(c)c.checked=true;});})();</script>
-<script>/* Hash links to a <details> (or anything inside one) open it, on load, on hashchange, and on click. */
-(function(){function det(id){if(!id)return null;var el=null;try{el=document.getElementById(decodeURIComponent(id));}catch(e){el=document.getElementById(id);}if(!el)return null;var d=el.tagName==="DETAILS"?el:(el.closest?el.closest("details"):null);var p=d;while(p){p.open=true;p=p.parentElement&&p.parentElement.closest?p.parentElement.closest("details"):null;}return d?el:null;}
-function go(){var el=det(location.hash.slice(1));if(el&&el.scrollIntoView)setTimeout(function(){el.scrollIntoView({block:"start"});},0);}
-document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="#"]'):null;if(a)det(a.getAttribute("href").slice(1));});
-window.addEventListener("hashchange",go);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>
+<script>
+addEventListener("DOMContentLoaded",function(){
+ if(window.DojoSFX)DojoSFX.init({key:"bella-sfx"});
+ var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ // promo video: plays muted only while on screen, never with reduced motion; controls otherwise
+ var v=document.getElementById("promo");
+ if(v){
+  if(RM||!("IntersectionObserver" in window)){v.controls=true;}
+  else{new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}else v.pause();});},{threshold:.35}).observe(v);}
+ }
+ // plan buttons preselect the form
+ document.querySelectorAll("[data-plan]").forEach(function(a){a.addEventListener("click",function(){var s=document.getElementById("f-plan");if(s)s.value=a.getAttribute("data-plan");});});
+ // form: send whoosh; thank-you chime on return
+ var f=document.getElementById("start-form");
+ if(f)f.addEventListener("submit",function(){try{sessionStorage.setItem("bella-sent","1")}catch(e){} if(window.DojoSFX)DojoSFX.play("send");});
+ if(/[?&]sent=1/.test(location.search)){var s=document.getElementById("sent");if(s)s.classList.add("on");var once=null;try{once=sessionStorage.getItem("bella-sent");sessionStorage.removeItem("bella-sent")}catch(e){} if(once&&window.DojoSFX){DojoSFX.toast("Sent to Jeremy");}}
+});
+</script>
 </body>
 </html>
