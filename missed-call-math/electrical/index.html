@@ -178,5 +178,6 @@ calc();
 function go(){var el=det(location.hash.slice(1));if(el&&el.scrollIntoView)setTimeout(function(){el.scrollIntoView({block:"start"});},0);}
 document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="#"]'):null;if(a)det(a.getAttribute("href").slice(1));});
 window.addEventListener("hashchange",go);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b480999531d349239fb934ed77ff1708"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
