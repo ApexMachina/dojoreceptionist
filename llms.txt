@@ -1,6 +1,6 @@
 # Bella · AI receptionist by Dojo Studios
 
-> Bella is an AI phone receptionist for small and mid-size businesses. She answers every call routed to her, 24/7, tells every caller she's an AI and that the call is recorded, takes the caller's name, number and reason, and emails the business each caller's details right after the call. Built and set up personally by Jeremy Alvarado (founder, Dojo Studios; U.S. Marine Corps veteran), based in Veneta, Lane County, Oregon, serving Lane County (Eugene, Springfield, Veneta, Cottage Grove, Junction City, Florence) and businesses anywhere in the U.S.
+> Bella is an AI phone receptionist for small and mid-size businesses. She answers every call routed to her, 24/7, tells every caller she's an AI and that the call is recorded, takes the caller's name, number and reason, and emails the business each caller's details right after the call. Built and set up personally by Jeremy Alvarado (founder, Dojo Studios; U.S. Marine Corps veteran), serving businesses anywhere in the U.S.
 
 ## Live today
 - Answers calls 24/7 (calls the business can't pick up are forwarded to Bella; the business keeps its number)
